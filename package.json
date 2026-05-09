@@ -1,0 +1,11 @@
+{
+  "name": "ezfacility-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EZFacility Design System documentation site (static HTML/CSS/JS).",
+  "scripts": {
+    "dev":        "npx --yes serve -l 8000 .",
+    "start":      "npx --yes serve -l 8000 .",
+    "build:demo": "node scripts/build-demo.js"
+  }
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Side panels · EZFacility Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/ezf.css">
+<link rel="stylesheet" href="../assets/css/m3-shell.css">
+</head>
+<body class="m3" data-page="comp-panels" data-family="components" data-root="../">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="m3-topbar" role="banner">
+  <button class="m3-tb-mob" aria-label="Open navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  <a class="m3-tb-brand" href="../index.html">
+    <img class="m3-tb-mark" src="../assets/img/logos/ezfacility-mark-icon.svg" alt="EZFacility" width="28" height="28" />
+    <span><span class="m3-tb-name">EZFacility</span><span class="m3-tb-sub">Design System</span></span>
+  </a>
+  <nav class="m3-tb-nav" aria-label="Primary">
+    <a data-family="foundations" href="../foundations/overview.html">Foundations</a>
+    <a data-family="styles"      href="../styles/overview.html">Styles</a>
+    <a data-family="components"  href="../components/overview.html">Components</a>
+  </nav>
+  <div class="m3-tb-spacer"></div>
+
+  <div class="m3-toolkit" id="toolkitWrap">
+    <button class="ezf-btn btn-p btn-lg m3-toolkit-btn" id="toolkitBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="toolkitMenu">
+      Get the toolkit
+      <svg class="m3-toolkit-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="m3-toolkit-menu" id="toolkitMenu" role="menu" aria-labelledby="toolkitBtn" hidden>
+      <a class="m3-toolkit-item" role="menuitem" href="https://www.figma.com/design/YQziCQdvyooW4Nnu21WTlh/EZ-Facility-Design-System?node-id=10-3&t=XO4UO27DhNJaAQ96-1" target="_blank" rel="noopener noreferrer">
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 38 57" fill="none" aria-hidden="true"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1ABCFE"/><path d="M0 47.5a9.5 9.5 0 0 1 9.5-9.5H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Figma library</span>
+          <span class="m3-toolkit-sub">Components, variables, examples</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
+      </a>
+      <button class="m3-toolkit-item" role="menuitem" type="button" data-toolkit-action="icon-pack">
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/><circle cx="11" cy="11" r="2"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Icon pack</span>
+          <span class="m3-toolkit-sub">All Streamline Light SVGs · password required</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg></span>
+      </button>
+      <a class="m3-toolkit-item" role="menuitem" href="../assets/downloads/ezfacility-logos-svg.zip" download>
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M7 14h2M11 14h2M15 14h2"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Logo pack — SVGs</span>
+          <span class="m3-toolkit-sub">All 12 variants · vector · 18 KB</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+      </a>
+      <a class="m3-toolkit-item" role="menuitem" href="../assets/downloads/ezfacility-logos-png.zip" download>
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="1.5" fill="currentColor"/><path d="m21 16-4.5-5L9 21"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Logo pack — PNGs</span>
+          <span class="m3-toolkit-sub">1×, 2× &amp; 3× of every variant · 286 KB</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+      </a>
+      <a class="m3-toolkit-item" role="menuitem" href="../assets/downloads/ezfacility-figma-variables.zip" download>
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="3"/><circle cx="12" cy="12" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Variables (Figma format)</span>
+          <span class="m3-toolkit-sub">4 JSON files · matches Figma's native importer · IMPORT-INSTRUCTIONS.txt inside</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+      </a>
+    </div>
+  </div>
+</header>
+<div class="m3-mob-overlay" aria-hidden="true"></div>
+<div class="m3-shell">
+  <aside class="m3-side" aria-label="Sidebar"><nav class="m3-nav" aria-label="Main">
+  <div class="m3-side-search" role="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+    <input type="search" placeholder="Search documentation" />
+  </div>
+  <a class="m3-nav-item" data-page="home" href="../index.html"><span class="m3-nav-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 12 3l9 9"/><path d="M5 10v10h14V10"/></svg></span>Get started</a>
+  <div class="m3-nav-collapsible" data-open="true">
+    <div class="m3-nav-grouphd"><span>Foundations</span><span class="m3-nav-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg></span></div>
+    <div class="m3-nav-sub">
+      <a class="m3-nav-item" data-page="foundations-overview" href="../foundations/overview.html">Overview</a>
+      <a class="m3-nav-item" data-page="foundations-accessibility" href="../foundations/accessibility.html">Accessibility</a>
+      <a class="m3-nav-item" data-page="foundations-adaptive" href="../foundations/adaptive-design.html">Adaptive design</a>
+      <a class="m3-nav-item" data-page="foundations-customization" href="../foundations/customization.html">Customization</a>
+      <a class="m3-nav-item" data-page="foundations-tokens" href="../foundations/design-tokens.html">Design tokens</a>
+      <a class="m3-nav-item" data-page="foundations-interaction" href="../foundations/interaction-states.html">Interaction states</a>
+      <a class="m3-nav-item" data-page="foundations-layout" href="../foundations/layout.html">Layout</a>
+      <a class="m3-nav-item" data-page="foundations-logo" href="../foundations/logo.html">Logo &amp; brand mark</a>
+    </div>
+  </div>
+  <div class="m3-nav-collapsible" data-open="true">
+    <div class="m3-nav-grouphd"><span>Styles</span><span class="m3-nav-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg></span></div>
+    <div class="m3-nav-sub">
+      <a class="m3-nav-item" data-page="styles-overview" href="../styles/overview.html">Overview</a>
+      <a class="m3-nav-item" data-page="styles-color" href="../styles/color.html">Color</a>
+      <a class="m3-nav-item" data-page="styles-elevation" href="../styles/elevation.html">Elevation</a>
+      <a class="m3-nav-item" data-page="styles-icons" href="../styles/icons.html">Icons</a>
+      <a class="m3-nav-item" data-page="styles-motion" href="../styles/motion.html">Motion</a>
+      <a class="m3-nav-item" data-page="styles-shape" href="../styles/shape.html">Shape</a>
+      <a class="m3-nav-item" data-page="styles-typography" href="../styles/typography.html">Typography</a>
+    </div>
+  </div>
+  <div class="m3-nav-collapsible" data-open="true">
+    <div class="m3-nav-grouphd"><span>Components</span><span class="m3-nav-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg></span></div>
+    <div class="m3-nav-sub">
+      <a class="m3-nav-item" data-page="comp-overview" href="../components/overview.html">Overview</a>
+      <a class="m3-nav-item" data-page="comp-accordion" href="../components/accordion.html">Accordion</a>
+      <a class="m3-nav-item" data-page="comp-badges" href="../components/badges.html">Badges</a>
+      <a class="m3-nav-item" data-page="comp-banners" href="../components/banners.html">Banners</a>
+      <a class="m3-nav-item" data-page="comp-breadcrumbs" href="../components/breadcrumbs.html">Breadcrumbs</a>
+      <a class="m3-nav-item" data-page="comp-buttons" href="../components/buttons.html">Buttons</a>
+      <a class="m3-nav-item" data-page="comp-cards" href="../components/cards.html">Cards</a>
+      <a class="m3-nav-item" data-page="comp-datetime" href="../components/date-time-pickers.html">Date &amp; time pickers</a>
+      <a class="m3-nav-item" data-page="comp-dialogs" href="../components/dialogs.html">Dialogs</a>
+      <a class="m3-nav-item" data-page="comp-dropdowns" href="../components/dropdown-menus.html">Dropdown menus</a>
+      <a class="m3-nav-item" data-page="comp-empty" href="../components/empty-states.html">Empty states</a>
+      <a class="m3-nav-item" data-page="comp-fileupload" href="../components/file-upload.html">File upload</a>
+      <a class="m3-nav-item" data-page="comp-forms" href="../components/forms.html">Form elements</a>
+      <a class="m3-nav-item" data-page="comp-loading" href="../components/loading-indicators.html">Loading indicators</a>
+      <a class="m3-nav-item" data-page="comp-navigation" href="../components/navigation.html">Navigation</a>
+      <a class="m3-nav-item" data-page="comp-pagination" href="../components/pagination.html">Pagination</a>
+      <a class="m3-nav-item active" data-page="comp-panels" href="../components/side-panels.html">Side panels</a>
+      <a class="m3-nav-item" data-page="comp-stepper" href="../components/steppers.html">Steppers</a>
+      <a class="m3-nav-item" data-page="comp-tables" href="../components/tables.html">Tables &amp; grids</a>
+      <a class="m3-nav-item" data-page="comp-tabs" href="../components/tabs.html">Tabs</a>
+      <a class="m3-nav-item" data-page="comp-toasts" href="../components/toasts-alerts.html">Toasts &amp; alerts</a>
+      <a class="m3-nav-item" data-page="comp-toggle" href="../components/toggle-switch.html">Toggle / switch</a>
+      <a class="m3-nav-item" data-page="comp-tooltip" href="../components/tooltip-popover.html">Tooltip &amp; popover</a>
+    </div>
+  </div>
+</nav></aside>
+  <main class="m3-main" id="main">
+    <div class="m3-main-in">
+      <div class="m3-content">
+        <nav class="m3-bc" aria-label="Breadcrumb">
+  <a href="../index.html">EZFacility</a>
+  <span class="m3-bc-sep">›</span>
+  <a href="../components/overview.html">Components</a>
+  <span class="m3-bc-sep">›</span>
+  <span class="m3-bc-cur">Side panels</span>
+</nav>
+        <header class="m3-hero">
+  <span class="m3-hero-eyebrow">Components</span>
+  <h1 class="m3-hero-title">Side panels</h1>
+  <p class="m3-hero-lede">Right-anchored overlay panels for context: notifications, chat, member detail or wide data grids. Three fixed widths: 1/4, 1/3, 1/2 of the viewport.</p>
+</header>
+        <section class="m3-section" id="panels-spec">
+<div class="sec-hd"><div class="sec-tag">10 &#8212; Components</div><h2 class="m3-h2 sec-title">Side Panels</h2><p class="sec-desc">Right-anchored overlay panels. Three fixed widths. Five types: Notifications, Chat, Grid, Form, Read-Only. Child panels include a back link. Some panels have a tab bar directly under the heading.</p></div><div class="card"><div class="card-title">Width variants</div><div style="display:flex;flex-direction:column;gap:0;margin-bottom:8px"><div style="display:flex;align-items:center;gap:16px;padding:10px 0;border-bottom:1px solid rgba(161,189,198,0.08)"><div style="display:flex;gap:3px;align-items:flex-end;width:80px;flex-shrink:0"><div style="flex:1;height:28px;background:var(--sg-s2);border-radius:3px 0 0 3px"></div><div style="width:25%;height:32px;background:#00c28a;border-radius:3px;opacity:0.85;min-width:20px"></div></div><div><div style="font-size:13px;font-weight:600;color:var(--sg-tx)">1/4 screen</div><div style="font-size:11px;color:var(--sg-txm)">Compact: notifications, quick actions, brief context</div></div></div><div style="display:flex;align-items:center;gap:16px;padding:10px 0;border-bottom:1px solid rgba(161,189,198,0.08)"><div style="display:flex;gap:3px;align-items:flex-end;width:80px;flex-shrink:0"><div style="flex:1;height:28px;background:var(--sg-s2);border-radius:3px 0 0 3px"></div><div style="width:33%;height:32px;background:#00c28a;border-radius:3px;opacity:0.85;min-width:20px"></div></div><div><div style="font-size:13px;font-weight:600;color:var(--sg-tx)">1/3 screen</div><div style="font-size:11px;color:var(--sg-txm)">Standard: forms, chat, filtered lists, read-only detail</div></div></div><div style="display:flex;align-items:center;gap:16px;padding:10px 0;border-bottom:1px solid rgba(161,189,198,0.08)"><div style="display:flex;gap:3px;align-items:flex-end;width:80px;flex-shrink:0"><div style="flex:1;height:28px;background:var(--sg-s2);border-radius:3px 0 0 3px"></div><div style="width:50%;height:32px;background:#00c28a;border-radius:3px;opacity:0.85;min-width:20px"></div></div><div><div style="font-size:13px;font-weight:600;color:var(--sg-tx)">1/2 screen</div><div style="font-size:11px;color:var(--sg-txm)">Wide: data grids, multi-step forms, rich comparison views</div></div></div></div></div><div class="card preview-card"><div class="card-title">Type 1 — Notifications (1/4 width)</div><div class="mode-toggle" role="group" aria-label="Preview theme"><button class="mtog active" onclick="setMode(this,'dark')" aria-pressed="true">Dark</button><button class="mtog" onclick="setMode(this,'light')" aria-pressed="false">Light</button></div><div data-mode="dark"><div class="panel-wrap"><div class="panel-area"><div class="pc-skel" style="height:20px;width:55%;margin-bottom:10px"></div><div class="pc-skel" style="height:14px;width:70%;margin-bottom:8px"></div><div class="pc-skel" style="height:14px;width:40%"></div></div><div class="panel" style="width:260px" role="complementary" aria-label="Notifications"><div class="panel-hd"><span class="panel-ttl">Notifications</span><button class="panel-x" aria-label="Close panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="panel-body"><div class="pc-row" style="display:flex;align-items:flex-start;gap:10px;padding:10px 0"><div class="av-sm" style="flex-shrink:0">AJ</div><div style="flex:1"><div class="pc-text" style="font-size:12px;line-height:1.4">Alex Johnson booked a yoga class</div><div class="pc-muted" style="font-size:11px;margin-top:2px">2 min ago</div></div><div style="width:7px;height:7px;border-radius:50%;background:#00c28a;flex-shrink:0"></div></div><div class="pc-row" style="display:flex;align-items:flex-start;gap:10px;padding:10px 0"><div class="av-sm" style="flex-shrink:0">SW</div><div style="flex:1"><div class="pc-text" style="font-size:12px;line-height:1.4">Sarah Wilson membership renewal due</div><div class="pc-muted" style="font-size:11px;margin-top:2px">1 hr ago</div></div><div style="width:7px;height:7px;border-radius:50%;background:#00c28a;flex-shrink:0"></div></div><div class="pc-row" style="display:flex;align-items:flex-start;gap:10px;padding:10px 0"><div class="av-sm" style="flex-shrink:0">MB</div><div style="flex:1"><div class="pc-text" style="font-size:12px;line-height:1.4">Mike Brown payment processed</div><div class="pc-muted" style="font-size:11px;margin-top:2px">3 hrs ago</div></div><div style="width:7px"></div></div></div></div></div></div></div><div class="card preview-card"><div class="card-title">Type 2 — Chat (1/3 width)</div><div class="mode-toggle" role="group" aria-label="Preview theme"><button class="mtog active" onclick="setMode(this,'dark')" aria-pressed="true">Dark</button><button class="mtog" onclick="setMode(this,'light')" aria-pressed="false">Light</button></div><div data-mode="dark"><div class="panel-wrap"><div class="panel-area"><div class="pc-skel" style="height:20px;width:55%;margin-bottom:10px"></div><div class="pc-skel" style="height:14px;width:70%;margin-bottom:8px"></div><div class="pc-skel" style="height:14px;width:40%"></div></div><div class="panel" style="width:300px" role="complementary" aria-label="Chat"><div class="panel-hd"><span class="panel-ttl">Chat</span><button class="panel-x" aria-label="Close panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="panel-body"><div style="display:flex;justify-content:flex-start;margin-bottom:8px"><div style="max-width:80%;background:rgba(161,189,198,0.08);border-radius:10px;padding:8px 12px"><div class="pc-text" style="font-size:12px;line-height:1.5">Hi, I need to update my membership plan.</div><div class="pc-muted" style="font-size:10px;margin-top:3px;text-align:left">10:42 AM</div></div></div><div style="display:flex;justify-content:flex-end;margin-bottom:8px"><div style="max-width:80%;background:rgba(0,194,138,0.15);border-radius:10px;padding:8px 12px"><div class="pc-text" style="font-size:12px;line-height:1.5">Sure! Would you like to upgrade to Premium?</div><div class="pc-muted" style="font-size:10px;margin-top:3px;text-align:right">10:43 AM</div></div></div><div style="display:flex;justify-content:flex-start;margin-bottom:8px"><div style="max-width:80%;background:rgba(161,189,198,0.08);border-radius:10px;padding:8px 12px"><div class="pc-text" style="font-size:12px;line-height:1.5">Yes, and I also want to add a guest pass.</div><div class="pc-muted" style="font-size:10px;margin-top:3px;text-align:left">10:44 AM</div></div></div><div style="display:flex;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(161,189,198,0.08)"><input class="ezf-inp" type="text" placeholder="Type a message…" style="flex:1" aria-label="Message"><button class="ezf-btn btn-p" style="background:#00c28a;color:#0a0e0f;flex-shrink:0">Send</button></div></div></div></div></div></div><div class="card preview-card"><div class="card-title">Type 3 — Member grid (1/2 width)</div><div class="mode-toggle" role="group" aria-label="Preview theme"><button class="mtog active" onclick="setMode(this,'dark')" aria-pressed="true">Dark</button><button class="mtog" onclick="setMode(this,'light')" aria-pressed="false">Light</button></div><div data-mode="dark"><div class="panel-wrap"><div class="panel-area"><div class="pc-skel" style="height:20px;width:55%;margin-bottom:10px"></div><div class="pc-skel" style="height:14px;width:70%;margin-bottom:8px"></div><div class="pc-skel" style="height:14px;width:40%"></div></div><div class="panel" style="width:480px" role="complementary" aria-label="Member List"><div class="panel-hd"><span class="panel-ttl">Member List</span><button class="panel-x" aria-label="Close panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="panel-body"><div style="font-size:11px;color:var(--sg-txm);margin-bottom:10px">Showing 5 of 142 members</div><div style="border:1px solid rgba(161,189,198,0.12);border-radius:6px;overflow:hidden"><div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid rgba(161,189,198,0.12);font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--sg-txm)"><span>Member</span><span>Plan</span><span>Status</span><span>Expires</span></div><div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid rgba(161,189,198,0.07);font-size:12px;align-items:center"><span style="color:var(--sg-tx)">Alex Johnson</span><span style="color:var(--sg-txm)">Monthly Premium</span><span style="color:#00c28a;font-weight:600;font-size:11px">Active</span><span style="color:var(--sg-txm)">Feb 2026</span></div><div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid rgba(161,189,198,0.07);font-size:12px;align-items:center"><span style="color:var(--sg-tx)">Sarah Wilson</span><span style="color:var(--sg-txm)">Annual Standard</span><span style="color:#00c28a;font-weight:600;font-size:11px">Active</span><span style="color:var(--sg-txm)">Oct 2026</span></div><div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid rgba(161,189,198,0.07);font-size:12px;align-items:center"><span style="color:var(--sg-tx)">Mike Brown</span><span style="color:var(--sg-txm)">Day Pass</span><span style="color:#6e8b94;font-weight:600;font-size:11px">Inactive</span><span style="color:var(--sg-txm)">—</span></div><div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid rgba(161,189,198,0.07);font-size:12px;align-items:center"><span style="color:var(--sg-tx)">Linda Kim</span><span style="color:var(--sg-txm)">Monthly Premium</span><span style="color:#c9a300;font-weight:600;font-size:11px">Pending</span><span style="color:var(--sg-txm)">Mar 2026</span></div><div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid rgba(161,189,198,0.07);font-size:12px;align-items:center"><span style="color:var(--sg-tx)">James Davis</span><span style="color:var(--sg-txm)">Annual Premium</span><span style="color:#00c28a;font-weight:600;font-size:11px">Active</span><span style="color:var(--sg-txm)">Dec 2026</span></div></div><div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px"><button class="ezf-btn btn-s" style="font-size:11px">&#x2190; Prev</button><span style="font-size:11px;color:var(--sg-txm)">Page 1 of 29</span><button class="ezf-btn btn-s" style="font-size:11px">Next &#x2192;</button></div></div></div></div></div></div><div class="card preview-card"><div class="card-title">Type 4 — Form with tabs (1/3 width)</div><div class="mode-toggle" role="group" aria-label="Preview theme"><button class="mtog active" onclick="setMode(this,'dark')" aria-pressed="true">Dark</button><button class="mtog" onclick="setMode(this,'light')" aria-pressed="false">Light</button></div><div data-mode="dark"><div class="panel-wrap"><div class="panel-area"><div class="pc-skel" style="height:20px;width:55%;margin-bottom:10px"></div><div class="pc-skel" style="height:14px;width:70%;margin-bottom:8px"></div><div class="pc-skel" style="height:14px;width:40%"></div></div><div class="panel" style="width:300px" role="complementary" aria-label="Edit Member"><div class="panel-hd"><span class="panel-ttl">Edit Member</span><button class="panel-x" aria-label="Close panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="panel-body"><div role="tablist" class="tab-list" style="margin:0 -20px 16px;padding:0 20px"><button class="tab-btn tab-active" role="tab" style="font-size:12px;padding:8px 12px">Profile</button><button class="tab-btn" role="tab" style="font-size:12px;padding:8px 12px">Billing</button><button class="tab-btn" role="tab" style="font-size:12px;padding:8px 12px">Notes</button></div><div style="margin-bottom:12px"><label class="ezf-lbl" style="display:block;margin-bottom:4px">First name</label><input class="ezf-inp" type="text" placeholder="Alex" style="width:100%;box-sizing:border-box" aria-label="First name"></div><div style="margin-bottom:12px"><label class="ezf-lbl" style="display:block;margin-bottom:4px">Last name</label><input class="ezf-inp" type="text" placeholder="Johnson" style="width:100%;box-sizing:border-box" aria-label="Last name"></div><div style="margin-bottom:12px"><label class="ezf-lbl" style="display:block;margin-bottom:4px">Email</label><input class="ezf-inp" type="text" placeholder="a.johnson@email.com" style="width:100%;box-sizing:border-box" aria-label="Email"></div><div style="margin-bottom:12px"><label class="ezf-lbl" style="display:block;margin-bottom:4px">Membership</label><input class="ezf-inp" type="text" placeholder="Monthly Premium" style="width:100%;box-sizing:border-box" aria-label="Membership"></div><div style="display:flex;gap:8px;margin-top:4px"><button class="ezf-btn btn-p" style="background:#00c28a;color:#0a0e0f;flex:1">Save</button><button class="ezf-btn btn-s">Cancel</button></div></div></div></div></div></div><div class="card preview-card"><div class="card-title">Type 5 — Read-only with child panel back link</div><div class="mode-toggle" role="group" aria-label="Preview theme"><button class="mtog active" onclick="setMode(this,'dark')" aria-pressed="true">Dark</button><button class="mtog" onclick="setMode(this,'light')" aria-pressed="false">Light</button></div><div data-mode="dark"><div class="panel-wrap"><div class="panel-area"><div class="pc-skel" style="height:20px;width:55%;margin-bottom:10px"></div><div class="pc-skel" style="height:14px;width:70%;margin-bottom:8px"></div><div class="pc-skel" style="height:14px;width:40%"></div></div><div class="panel" style="width:300px" role="complementary" aria-label="Alex Johnson"><div class="panel-hd"><span class="panel-ttl">Alex Johnson</span><button class="panel-x" aria-label="Close panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="panel-body"><button style="background:none;border:none;color:#00c28a;font-size:12px;font-family:var(--sg-font);cursor:pointer;padding:0 0 0 2px;display:flex;align-items:center;gap:4px;margin-bottom:8px">&#8592; Back to Members</button><div class="pc-row" style="display:flex;justify-content:space-between;font-size:12px;padding:6px 0"><span class="pc-muted">Email</span><span class="pc-text">a.johnson@email.com</span></div><div class="pc-row" style="display:flex;justify-content:space-between;font-size:12px;padding:6px 0"><span class="pc-muted">Phone</span><span class="pc-text">(555) 201-3456</span></div><div class="pc-row" style="display:flex;justify-content:space-between;font-size:12px;padding:6px 0"><span class="pc-muted">Member since</span><span class="pc-text">Jan 2023</span></div><div class="pc-row" style="display:flex;justify-content:space-between;font-size:12px;padding:6px 0"><span class="pc-muted">Next renewal</span><span class="pc-text">Feb 2025</span></div></div></div></div></div></div>
+</section>
+        <nav class="m3-pager" aria-label="Pagination">
+  <a class="m3-pager-link" href="../components/pagination.html"><span class="m3-pager-lbl">← Previous</span><span class="m3-pager-name">Pagination</span></a>
+  <a class="m3-pager-link m3-pager-next" href="../components/steppers.html"><span class="m3-pager-lbl">Next →</span><span class="m3-pager-name">Steppers</span></a>
+</nav>
+        <footer class="m3-foot">
+          <span>EZFacility Design System · v1.4</span>
+          <span>Built with Fira Sans · Streamline Light icons</span>
+        </footer>
+      </div>
+      <aside class="m3-toc" aria-label="On this page">
+        <div class="m3-toc-hd">On this page</div>
+        <ul class="m3-toc-list"></ul>
+      </aside>
+    </div>
+  </main>
+</div>
+<div class="toast-notif" id="copyNotif" role="status" aria-live="polite"></div>
+<script src="../assets/js/search-index.js"></script>
+<script src="../assets/js/shell.js"></script>
+</body>
+</html>

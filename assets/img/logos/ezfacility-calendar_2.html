@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EZFacility – Schedule Calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green: #00c28a;
+    --green-dark: #007a55;
+    --green-brand-text: #078a66;
+    --text-heading: #101828;
+    --text-body: #4a5565;
+    --border: #e5e7eb;
+    --bg-white: #ffffff;
+    --bg-light: #f9fafb;
+    --bg-medium: #f3f4f6;
+    --font-base: 'Fira Sans', sans-serif;
+    --font-ui: 'Fira Sans', sans-serif;
+    --shadow-xs: 0 1px 1px rgba(29,41,61,0.04);
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+    --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px rgba(0,0,0,0.05);
+    --radius: 8px;
+    --radius-lg: 12px;
+
+    /* event colors */
+    --red-bg: #fef0f2; --red-border: #ffccd3; --red-text: #8b0836;
+    --cyan-bg: #f0fdff; --cyan-border: #a2f4fd; --cyan-text: #0092b8;
+    --purple-bg: #f7f0ff; --purple-border: #e9d4ff; --purple-text: #9810fa;
+    --orange-bg: #fff8f1; --orange-border: #fcd9bd; --orange-text: #771d1d;
+    --green-bg: #f0fdf4; --green-border: #bbf7d0; --green-text: #166534;
+    --blue-bg: #eff6ff; --blue-border: #bfdbfe; --blue-text: #1d4ed8;
+  }
+
+  body {
+    font-family: var(--font-base);
+    background: var(--bg-medium);
+    color: var(--text-body);
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    font-size: 14px;
+  }
+
+  /* ─── SIDEBAR ─── */
+  .sidebar {
+    width: 208px;
+    min-width: 208px;
+    background: var(--bg-white);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 20px;
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  .sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-family: var(--font-ui);
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .logo-ez { color: var(--text-heading); }
+  .logo-facility { color: var(--green); }
+
+  .btn-icon {
+    width: 36px; height: 36px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: var(--radius);
+    border: none; background: transparent; cursor: pointer; color: var(--text-body);
+  }
+  .btn-icon:hover { background: var(--bg-light); }
+  .btn-icon svg { width: 20px; height: 20px; }
+
+  .nav-list { display: flex; flex-direction: column; gap: 8px; }
+
+  .nav-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 6px 8px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-family: var(--font-ui);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-body);
+    transition: background 0.12s;
+    user-select: none;
+  }
+  .nav-item:hover { background: var(--bg-light); }
+  .nav-item.active, .nav-item.active-parent { background: var(--bg-light); color: var(--green-brand-text); }
+
+  .nav-item-left { display: flex; align-items: center; gap: 6px; }
+  .nav-item-left svg { width: 20px; height: 20px; flex-shrink: 0; }
+  .nav-angle { width: 16px; height: 16px; opacity: 0.6; }
+  .nav-angle svg { width: 16px; height: 16px; }
+
+  .nav-subitems { display: flex; flex-direction: column; gap: 8px; }
+  .nav-subitem {
+    display: flex; align-items: center;
+    padding: 6px 8px 6px 32px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-family: var(--font-ui);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-body);
+    transition: background 0.12s;
+  }
+  .nav-subitem:hover { background: var(--bg-light); }
+  .nav-subitem.active { background: var(--bg-light); color: var(--green-brand-text); }
+
+  /* ─── MAIN CONTENT ─── */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--bg-white);
+  }
+
+  /* ─── TOP NAV ─── */
+  .topnav {
+    height: 56px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    background: var(--bg-white);
+    flex-shrink: 0;
+  }
+
+  .topnav-left { display: flex; align-items: center; gap: 8px; }
+
+  .select-form {
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-white);
+    font-family: var(--font-base);
+    font-size: 14px;
+    color: var(--text-body);
+    cursor: pointer;
+    display: flex; align-items: center; gap: 8px;
+    min-width: 220px;
+  }
+  .select-form select {
+    border: none; background: transparent; font-family: var(--font-base);
+    font-size: 14px; color: var(--text-body); outline: none; width: 100%; cursor: pointer;
+  }
+
+  .topnav-right { display: flex; align-items: center; gap: 8px; }
+  .topnav-user { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--text-body); }
+
+  /* ─── CALENDAR AREA ─── */
+  .calendar-container {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 0;
+  }
+
+  /* ─── CALENDAR TOOLBAR ─── */
+  .cal-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    flex-shrink: 0;
+  }
+
+  .btn-outline {
+    display: flex; align-items: center; gap: 6px;
+    padding: 12px 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-white);
+    font-family: var(--font-base);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-body);
+    cursor: pointer;
+    box-shadow: var(--shadow-xs);
+    transition: background 0.1s;
+    white-space: nowrap;
+  }
+  .btn-outline:hover { background: var(--bg-light); }
+  .btn-outline svg { width: 16px; height: 16px; }
+
+  .btn-green {
+    display: flex; align-items: center; gap: 6px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: var(--radius);
+    background: var(--green);
+    font-family: var(--font-base);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-heading);
+    cursor: pointer;
+    box-shadow: var(--shadow-xs);
+    transition: filter 0.1s;
+    white-space: nowrap;
+  }
+  .btn-green:hover { filter: brightness(1.05); }
+  .btn-green svg { width: 16px; height: 16px; }
+
+  .datepicker-controls {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    height: 32px;
+  }
+
+  .nav-arrow-btn {
+    width: 32px; height: 32px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-light);
+    cursor: pointer;
+    box-shadow: var(--shadow-xs);
+    transition: background 0.1s;
+    color: var(--text-body);
+  }
+  .nav-arrow-btn:hover { background: var(--bg-medium); }
+  .nav-arrow-btn svg { width: 14px; height: 14px; }
+
+  .month-label {
+    width: 130px;
+    text-align: center;
+    font-family: var(--font-base);
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--text-heading);
+  }
+
+  /* ─── CALENDAR TABLE ─── */
+  .cal-table {
+    flex: 1;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .cal-table-header-row {
+    display: flex;
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+
+  .cal-header-search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .cal-toggle-text {
+    font-family: var(--font-ui);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-body);
+  }
+
+  .search-input {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 10px;
+    height: 36px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-white);
+    width: 256px;
+  }
+  .search-input input {
+    border: none; outline: none; background: transparent;
+    font-family: var(--font-base); font-size: 14px; color: var(--text-body);
+    width: 100%;
+  }
+  .search-input svg { width: 16px; height: 16px; color: #9ca3af; flex-shrink: 0; }
+
+  .filter-btn {
+    height: 36px;
+    padding: 0 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-white);
+    font-family: var(--font-base);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-body);
+    cursor: pointer;
+  }
+
+  .day-header-cell {
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-body);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-right: 1px solid var(--border);
+  }
+  .day-header-cell:last-child { border-right: none; }
+
+  /* ─── CALENDAR GRID ─── */
+  .cal-grid {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .cal-row {
+    display: flex;
+    flex: 1;
+    border-bottom: 1px solid var(--border);
+    min-height: 0;
+  }
+  .cal-row:last-child { border-bottom: none; }
+
+  .cal-cell {
+    flex: 1;
+    border-right: 1px solid var(--border);
+    padding: 2px;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    overflow: hidden;
+    min-width: 0;
+    cursor: default;
+    transition: background 0.08s;
+  }
+  .cal-cell:last-child { border-right: none; }
+  .cal-cell.other-month { background: #fafafa; }
+  .cal-cell.today { background: #f0fdf9; }
+
+  .cell-header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 2px;
+    flex-shrink: 0;
+  }
+
+  .date-num {
+    width: 22px; height: 22px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 30px;
+    font-family: var(--font-base);
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--text-heading);
+  }
+  .date-num.today-num {
+    background: var(--green);
+    color: white;
+  }
+  .date-num.other-month-num { color: #9ca3af; }
+
+  /* ─── EVENT PILLS ─── */
+  .event-pill {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    height: 22px;
+    min-width: 0;
+    border-radius: 4px;
+    border-width: 1px;
+    border-style: solid;
+    padding: 0 6px;
+    cursor: pointer;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: filter 0.1s, transform 0.1s;
+  }
+  .event-pill:hover { filter: brightness(0.97); transform: scale(1.01); }
+  .event-pill.selected { outline: 2px solid var(--text-heading); outline-offset: 1px; font-weight: 800; }
+
+  .event-name {
+    font-family: var(--font-base);
+    font-weight: 700;
+    font-size: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1;
+    min-width: 0;
+  }
+  .event-time {
+    font-family: var(--font-base);
+    font-weight: 400;
+    font-size: 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .event-row {
+    display: flex;
+    gap: 2px;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .excess-indicator {
+    font-family: var(--font-base);
+    font-weight: 500;
+    font-size: 10px;
+    color: var(--text-body);
+    padding: 2px 5px;
+    flex-shrink: 0;
+  }
+
+  /* event types */
+  .ev-red    { background: var(--red-bg);    border-color: var(--red-border);    color: var(--red-text); }
+  .ev-cyan   { background: var(--cyan-bg);   border-color: var(--cyan-border);   color: var(--cyan-text); }
+  .ev-purple { background: var(--purple-bg); border-color: var(--purple-border); color: var(--purple-text); }
+  .ev-orange { background: var(--orange-bg); border-color: var(--orange-border); color: var(--orange-text); }
+  .ev-green  { background: var(--green-bg);  border-color: var(--green-border);  color: var(--green-text); }
+  .ev-blue   { background: var(--blue-bg);   border-color: var(--blue-border);   color: var(--blue-text); }
+
+  /* ─── DETAIL POPUP ─── */
+  .popup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+  }
+  .popup-overlay.visible { pointer-events: all; }
+
+  .detail-popup {
+    position: absolute;
+    width: 320px;
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    opacity: 0;
+    transform: scale(0.96) translateY(-4px);
+    transition: opacity 0.18s ease, transform 0.18s ease;
+    pointer-events: none;
+    z-index: 200;
+  }
+  .detail-popup.visible {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    pointer-events: all;
+  }
+
+  .popup-heading {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .popup-dot {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .popup-title {
+    font-family: var(--font-ui);
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--text-heading);
+    line-height: 1.4;
+  }
+
+  .popup-body { display: flex; flex-direction: column; gap: 0; }
+  .popup-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 0;
+  }
+  .popup-row svg { width: 24px; height: 24px; opacity: 0.5; flex-shrink: 0; }
+  .popup-row-text {
+    font-family: var(--font-base);
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--text-body);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .popup-sep { border: none; border-top: 1px solid var(--border); margin: 8px 0; }
+
+  .progress-section { display: flex; flex-direction: column; gap: 6px; }
+  .progress-label-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--font-base);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-body);
+  }
+  .progress-label-right { display: flex; align-items: baseline; gap: 4px; }
+  .progress-num { font-size: 16px; font-weight: 700; color: var(--text-heading); letter-spacing: -0.4px; }
+  .progress-denom { font-size: 12px; color: var(--text-body); }
+  .progress-avail { font-size: 16px; font-weight: 700; color: var(--green-dark); letter-spacing: -0.4px; text-align: right; }
+
+  .progress-bar-bg {
+    height: 10px;
+    background: var(--bg-medium);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+  }
+  .progress-bar-fill {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    background: var(--green-dark);
+    border-radius: 12px;
+    transition: width 0.4s ease;
+  }
+
+  .popup-btn-row { display: flex; gap: 8px; }
+  .popup-btn-sm {
+    flex: 1;
+    height: 32px;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-light);
+    font-family: var(--font-base);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-body);
+    cursor: pointer;
+    box-shadow: var(--shadow-xs);
+  }
+  .popup-btn-sm:hover { background: var(--bg-medium); }
+  .popup-btn-sm svg { width: 14px; height: 14px; }
+
+  .popup-btn-green {
+    width: 100%;
+    height: 32px;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    border: none;
+    border-radius: var(--radius);
+    background: var(--green);
+    font-family: var(--font-base);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-heading);
+    cursor: pointer;
+  }
+  .popup-btn-green:hover { filter: brightness(1.05); }
+  .popup-btn-green svg { width: 14px; height: 14px; }
+
+  /* close popup on outside click backdrop */
+  .popup-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    display: none;
+  }
+  .popup-backdrop.visible { display: block; }
+</style>
+</head>
+<body>
+
+<!-- ─── SIDEBAR ─── -->
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="logo">
+      <span class="logo-ez">EZ</span><span class="logo-facility">Facility</span>
+    </div>
+    <button class="btn-icon" title="Collapse">
+      <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M11 15l-5-5 5-5M16 15l-5-5 5-5"/>
+      </svg>
+    </button>
+  </div>
+
+  <nav class="nav-list">
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="3"/><path stroke-linecap="round" d="M10 3v1m0 12v1M3 10h1m12 0h1m-2.636-5.364-.707.707M5.343 14.657l-.707.707m0-9.9.707.707M14.657 14.657l.707.707"/></svg>
+        <span>Administration</span>
+      </div>
+      <svg class="nav-angle" fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M4 6l4 4 4-4"/></svg>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M9 11l2 2 4-4m-1-5a8 8 0 11-7.586 10.814"/></svg>
+        <span>Attendance</span>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="12" height="14" rx="1"/><path stroke-linecap="round" d="M7 7h6M7 10h6M7 13h4"/></svg>
+        <span>Check-in</span>
+      </div>
+      <svg class="nav-angle" fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M4 6l4 4 4-4"/></svg>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M7 11a4 4 0 100-8 4 4 0 000 8zm7 6a4 4 0 10-8 0m14-4a4 4 0 10-7.586 1"/></svg>
+        <span>Clients</span>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="16" height="12" rx="1"/><path stroke-linecap="round" d="M2 9h16M7 5V3m6 2V3"/></svg>
+        <span>Email Campaigns</span>
+      </div>
+      <svg class="nav-angle" fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M4 6l4 4 4-4"/></svg>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="12" height="14" rx="1"/><path stroke-linecap="round" d="M7 7h6M7 10h6M7 13h4"/></svg>
+        <span>Equipment</span>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="12" height="14" rx="1"/><path stroke-linecap="round" d="M7 7h6M7 10h6M7 13h4"/></svg>
+        <span>EZLeagues</span>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="12" height="14" rx="1"/><path stroke-linecap="round" d="M7 7h6M7 10h6M7 13h4"/></svg>
+        <span>Groups</span>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="12" height="14" rx="1"/><path stroke-linecap="round" d="M7 7h6M7 10h6M7 13h4"/></svg>
+        <span>Lockers</span>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="3" y="9" width="14" height="8" rx="1"/><path stroke-linecap="round" d="M7 9V7a3 3 0 016 0v2"/><path stroke-linecap="round" d="M8 13h4"/></svg>
+        <span>POS</span>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="12" height="14" rx="1"/><path stroke-linecap="round" d="M7 7h6M7 10h6M7 13h4"/></svg>
+        <span>Reports</span>
+      </div>
+      <svg class="nav-angle" fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M4 6l4 4 4-4"/></svg>
+    </div>
+
+    <!-- Schedule (expanded, active) -->
+    <div class="nav-subitems">
+      <div class="nav-item active-parent">
+        <div class="nav-item-left">
+          <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="14" height="14" rx="1"/><path stroke-linecap="round" d="M7 2v4m6-4v4M3 10h14"/></svg>
+          <span>Schedule</span>
+        </div>
+        <svg class="nav-angle" fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M4 10l4-4 4 4"/></svg>
+      </div>
+      <div class="nav-subitem active">Schedule</div>
+      <div class="nav-subitem">Resources</div>
+    </div>
+
+    <div class="nav-item">
+      <div class="nav-item-left">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7"/><path stroke-linecap="round" d="M10 7v3.5l2 2"/></svg>
+        <span>Time Clock</span>
+      </div>
+      <svg class="nav-angle" fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M4 6l4 4 4-4"/></svg>
+    </div>
+  </nav>
+</aside>
+
+<!-- ─── MAIN ─── -->
+<main class="main">
+  <!-- Top Nav -->
+  <div class="topnav">
+    <div class="topnav-left">
+      <div class="select-form">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px;color:#9ca3af"><rect x="3" y="4" width="14" height="14" rx="1"/><path stroke-linecap="round" d="M7 2v4m6-4v4M3 10h14"/></svg>
+        <select>
+          <option>All Locations</option>
+          <option>Main Studio</option>
+          <option>Branch A</option>
+        </select>
+      </div>
+    </div>
+    <div class="topnav-right">
+      <button class="btn-icon" title="Notifications">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M10 2a6 6 0 00-6 6c0 3-1.5 4-1.5 5h15S16 11 16 8a6 6 0 00-6-6zm-1 16a2 2 0 004 0"/></svg>
+      </button>
+      <button class="btn-icon" title="Settings">
+        <svg fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="3"/><path stroke-linecap="round" d="M10 2a1 1 0 011 1v1a1 1 0 01-2 0V3a1 1 0 011-1zm0 14a1 1 0 011 1v1a1 1 0 01-2 0v-1a1 1 0 011-1zM2 10a1 1 0 011-1h1a1 1 0 010 2H3a1 1 0 01-1-1zm14 0a1 1 0 011-1h1a1 1 0 010 2h-1a1 1 0 01-1-1z"/></svg>
+      </button>
+      <span class="topnav-user">Sarah Mitchell</span>
+    </div>
+  </div>
+
+  <!-- Calendar -->
+  <div class="calendar-container">
+    <!-- Toolbar -->
+    <div class="cal-toolbar">
+      <button class="btn-outline">
+        Month view
+        <svg fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M4 6l4 4 4-4"/></svg>
+      </button>
+
+      <div class="datepicker-controls">
+        <button class="nav-arrow-btn" onclick="changeMonth(-1)" title="Previous month">
+          <svg fill="none" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M9 2L4 7l5 5"/></svg>
+        </button>
+        <div class="month-label" id="monthLabel">February 2026</div>
+        <button class="nav-arrow-btn" onclick="changeMonth(1)" title="Next month">
+          <svg fill="none" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M5 2l5 5-5 5"/></svg>
+        </button>
+      </div>
+
+      <button class="btn-green">
+        <svg fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" d="M8 2v12M2 8h12"/></svg>
+        Add Reservation
+      </button>
+    </div>
+
+    <!-- Calendar Table -->
+    <div class="cal-table">
+      <div class="cal-header-search">
+        <span class="cal-toggle-text">Show all reservations</span>
+        <div style="display:flex;gap:12px;align-items:center;">
+          <div class="search-input">
+            <svg fill="none" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4"/><path stroke-linecap="round" d="M10.5 10.5l3 3"/></svg>
+            <input type="text" placeholder="Search reservations...">
+          </div>
+          <button class="filter-btn">Filters</button>
+        </div>
+      </div>
+
+      <!-- Day headers -->
+      <div class="cal-table-header-row">
+        <div class="day-header-cell">Sun</div>
+        <div class="day-header-cell">Mon</div>
+        <div class="day-header-cell">Tue</div>
+        <div class="day-header-cell">Wed</div>
+        <div class="day-header-cell">Thu</div>
+        <div class="day-header-cell">Fri</div>
+        <div class="day-header-cell">Sat</div>
+      </div>
+
+      <!-- Grid -->
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+  </div>
+</main>
+
+<!-- Popup Backdrop -->
+<div class="popup-backdrop" id="popupBackdrop" onclick="closePopup()"></div>
+
+<!-- Detail Popup -->
+<div class="detail-popup" id="detailPopup">
+  <div class="popup-heading">
+    <div class="popup-dot" id="popupDot"></div>
+    <div class="popup-title" id="popupTitle">Morning Yoga Reset</div>
+  </div>
+  <div>
+    <div class="popup-body">
+      <div class="popup-row">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="1"/><path stroke-linecap="round" d="M8 3v4m8-4v4M3 11h18"/></svg>
+        <span class="popup-row-text" id="popupDate">Thursday, Feb 12, 2026</span>
+      </div>
+      <div class="popup-row">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 8v4l2.5 2.5"/></svg>
+        <span class="popup-row-text" id="popupTime">11:00am – 12:00pm</span>
+      </div>
+      <div class="popup-row">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" d="M12 12a4 4 0 100-8 4 4 0 000 8zm-8 8a8 8 0 0116 0"/></svg>
+        <span class="popup-row-text" id="popupInstructor">Alan Alda</span>
+      </div>
+      <div class="popup-row">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" d="M12 2C8.686 2 6 4.686 6 8c0 5.25 6 12 6 12s6-6.75 6-12c0-3.314-2.686-6-6-6z"/><circle cx="12" cy="8" r="2"/></svg>
+        <span class="popup-row-text" id="popupVenue">Studio B</span>
+      </div>
+    </div>
+    <hr class="popup-sep">
+    <div class="progress-section">
+      <div class="progress-label-row">
+        <span>Booked</span>
+        <div class="progress-label-right">
+          <span class="progress-num" id="popupBooked">32</span>
+          <span class="progress-denom" id="popupTotal">/ 36</span>
+        </div>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="popupBar" style="width:88%"></div>
+      </div>
+      <div class="progress-label-row">
+        <span>Available</span>
+        <span class="progress-avail" id="popupAvail">4</span>
+      </div>
+    </div>
+  </div>
+  <div class="popup-btn-row">
+    <button class="popup-btn-sm">
+      Open Clients
+      <svg fill="none" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M2 7h10M7 2l5 5-5 5"/></svg>
+    </button>
+    <button class="popup-btn-sm">
+      <svg fill="none" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" d="M7 1v12M1 7h12"/></svg>
+      Book A Client
+    </button>
+  </div>
+  <button class="popup-btn-green">
+    Open Reservation Details
+    <svg fill="none" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M2 7h10M7 2l5 5-5 5"/></svg>
+  </button>
+</div>
+
+<script>
+// ─── DATA ───
+const today = new Date();
+let currentYear = 2026;
+let currentMonth = 1; // 0-indexed; Feb = 1
+
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+// Event colors palette
+const COLORS = ['ev-red','ev-cyan','ev-purple','ev-orange','ev-green','ev-blue'];
+const DOT_COLORS = {
+  'ev-red': '#f43f5e', 'ev-cyan': '#0092b8', 'ev-purple': '#9810fa',
+  'ev-orange': '#fb923c', 'ev-green': '#16a34a', 'ev-blue': '#2563eb'
+};
+
+// Sample events — keyed by "YYYY-M-D" (month 0-indexed)
+const EVENTS = {
+  '2026-1-1':  [{name:'Power Yoga',time:'11am',color:'ev-red'},{name:'Meditation',time:'12pm',color:'ev-cyan'},{name:'Pilates',time:'1pm',color:'ev-purple'},{name:'Yoga',time:'2pm',color:'ev-red'},{name:'HIIT',time:'3pm',color:'ev-orange'},{name:'Spin',time:'4pm',color:'ev-blue'}],
+  '2026-1-2':  [{name:'Meditation',time:'9am',color:'ev-cyan'},{name:'HIIT',time:'10am',color:'ev-orange'},{name:'Kickboxing',time:'11am',color:'ev-red'}],
+  '2026-1-3':  [{name:'Pilates',time:'8am',color:'ev-purple'},{name:'Yoga',time:'10am',color:'ev-red'},{name:'Stretch',time:'12pm',color:'ev-green'}],
+  '2026-1-4':  [{name:'Spin',time:'7am',color:'ev-blue'},{name:'HIIT',time:'9am',color:'ev-orange'}],
+  '2026-1-5':  [{name:'Morning Yoga Reset',time:'11am',color:'ev-red'},{name:'Barre',time:'1pm',color:'ev-purple'},{name:'Pilates',time:'3pm',color:'ev-cyan'}],
+  '2026-1-6':  [{name:'Meditation',time:'8am',color:'ev-cyan'},{name:'Yoga',time:'10am',color:'ev-red'},{name:'HIIT',time:'12pm',color:'ev-orange'},{name:'Spin',time:'2pm',color:'ev-blue'}],
+  '2026-1-7':  [{name:'Kickboxing',time:'9am',color:'ev-red'},{name:'Pilates',time:'11am',color:'ev-purple'}],
+  '2026-1-8':  [{name:'Power Yoga',time:'10am',color:'ev-red'},{name:'Meditation',time:'12pm',color:'ev-cyan'}],
+  '2026-1-9':  [{name:'HIIT',time:'6am',color:'ev-orange'},{name:'Barre',time:'8am',color:'ev-purple'},{name:'Spin',time:'10am',color:'ev-blue'},{name:'Yoga',time:'12pm',color:'ev-red'}],
+  '2026-1-10': [{name:'Meditation',time:'9am',color:'ev-cyan'},{name:'Pilates',time:'11am',color:'ev-purple'}],
+  '2026-1-11': [{name:'Morning Yoga Reset',time:'11am',color:'ev-red'},{name:'HIIT',time:'1pm',color:'ev-orange'},{name:'Spin',time:'3pm',color:'ev-blue'}],
+  '2026-1-12': [{name:'Morning Yoga Reset',time:'11am',color:'ev-red'},{name:'Barre',time:'1pm',color:'ev-purple'},{name:'HIIT',time:'3pm',color:'ev-orange'},{name:'Spin',time:'5pm',color:'ev-blue'}],
+  '2026-1-13': [{name:'Pilates',time:'8am',color:'ev-purple'},{name:'Meditation',time:'10am',color:'ev-cyan'}],
+  '2026-1-14': [{name:'Kickboxing',time:'9am',color:'ev-red'},{name:'Yoga',time:'11am',color:'ev-red'},{name:'HIIT',time:'1pm',color:'ev-orange'}],
+  '2026-1-15': [{name:'Power Yoga',time:'10am',color:'ev-red'},{name:'Spin',time:'12pm',color:'ev-blue'},{name:'Barre',time:'2pm',color:'ev-purple'}],
+  '2026-1-16': [{name:'Meditation',time:'9am',color:'ev-cyan'},{name:'Pilates',time:'11am',color:'ev-purple'},{name:'HIIT',time:'1pm',color:'ev-orange'}],
+  '2026-1-17': [{name:'Yoga',time:'8am',color:'ev-red'},{name:'Spin',time:'10am',color:'ev-blue'}],
+  '2026-1-18': [{name:'Morning Yoga Reset',time:'11am',color:'ev-red'},{name:'Barre',time:'1pm',color:'ev-purple'}],
+  '2026-1-19': [{name:'HIIT',time:'6am',color:'ev-orange'},{name:'Meditation',time:'8am',color:'ev-cyan'},{name:'Pilates',time:'10am',color:'ev-purple'},{name:'Yoga',time:'12pm',color:'ev-red'}],
+  '2026-1-20': [{name:'Kickboxing',time:'9am',color:'ev-red'},{name:'Spin',time:'11am',color:'ev-blue'}],
+  '2026-1-21': [{name:'Power Yoga',time:'10am',color:'ev-red'},{name:'HIIT',time:'12pm',color:'ev-orange'}],
+  '2026-1-22': [{name:'Barre',time:'8am',color:'ev-purple'},{name:'Meditation',time:'10am',color:'ev-cyan'},{name:'Yoga',time:'12pm',color:'ev-red'}],
+  '2026-1-23': [{name:'Pilates',time:'9am',color:'ev-purple'},{name:'HIIT',time:'11am',color:'ev-orange'},{name:'Spin',time:'1pm',color:'ev-blue'}],
+  '2026-1-24': [{name:'Morning Yoga Reset',time:'11am',color:'ev-red'},{name:'Kickboxing',time:'1pm',color:'ev-red'}],
+  '2026-1-25': [{name:'Meditation',time:'8am',color:'ev-cyan'},{name:'Barre',time:'10am',color:'ev-purple'},{name:'HIIT',time:'12pm',color:'ev-orange'}],
+  '2026-1-26': [{name:'Yoga',time:'9am',color:'ev-red'},{name:'Pilates',time:'11am',color:'ev-purple'},{name:'Spin',time:'1pm',color:'ev-blue'}],
+  '2026-1-27': [{name:'Power Yoga',time:'10am',color:'ev-red'},{name:'HIIT',time:'12pm',color:'ev-orange'},{name:'Barre',time:'2pm',color:'ev-purple'}],
+  '2026-1-28': [{name:'Morning Yoga Reset',time:'11am',color:'ev-red'},{name:'Meditation',time:'1pm',color:'ev-cyan'},{name:'Spin',time:'3pm',color:'ev-blue'}],
+};
+
+// Event detail info
+const EVENT_DETAILS = {
+  'Morning Yoga Reset': { date:'Thursday, Feb 12, 2026', time:'11:00am – 12:00pm', instructor:'Alan Alda', venue:'Studio B', booked:32, total:36 },
+  'Power Yoga':         { date:'Sunday, Feb 1, 2026',    time:'11:00am – 12:00pm', instructor:'Maria Chen', venue:'Studio A', booked:20, total:25 },
+  'Meditation':         { date:'Various',                 time:'9:00am – 10:00am', instructor:'Tom Park',   venue:'Room 3',  booked:12, total:20 },
+  'Pilates':            { date:'Various',                 time:'8:00am – 9:00am',  instructor:'Lisa Ray',   venue:'Studio C', booked:15, total:18 },
+  'HIIT':               { date:'Various',                 time:'6:00am – 7:00am',  instructor:'Jake Moore', venue:'Gym Floor', booked:28, total:30 },
+  'Spin':               { date:'Various',                 time:'7:00am – 8:00am',  instructor:'Amy Torres', venue:'Spin Room', booked:18, total:22 },
+  'Barre':              { date:'Various',                 time:'1:00pm – 2:00pm',  instructor:'Nina Bell',  venue:'Studio B', booked:10, total:16 },
+  'Kickboxing':         { date:'Various',                 time:'9:00am – 10:00am', instructor:'Dan King',   venue:'Gym Floor', booked:22, total:24 },
+  'Yoga':               { date:'Various',                 time:'8:00am – 9:00am',  instructor:'Sara West',  venue:'Studio A', booked:19, total:24 },
+  'Stretch':            { date:'Various',                 time:'12:00pm – 1:00pm', instructor:'Pam Yu',     venue:'Room 2', booked:8,  total:15 },
+};
+
+let selectedPill = null;
+
+function getKey(y, m, d) { return `${y}-${m}-${d}`; }
+
+function buildCalendar() {
+  const grid = document.getElementById('calGrid');
+  grid.innerHTML = '';
+
+  const firstDay = new Date(currentYear, currentMonth, 1).getDay();
+  const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+  const daysInPrev = new Date(currentYear, currentMonth, 0).getDate();
+
+  document.getElementById('monthLabel').textContent = `${MONTHS[currentMonth]} ${currentYear}`;
+
+  // Build cells array
+  const cells = [];
+  for (let i = firstDay - 1; i >= 0; i--) {
+    cells.push({ day: daysInPrev - i, month: currentMonth - 1, year: currentYear, other: true });
+  }
+  for (let d = 1; d <= daysInMonth; d++) {
+    cells.push({ day: d, month: currentMonth, year: currentYear, other: false });
+  }
+  while (cells.length % 7 !== 0) {
+    cells.push({ day: cells.length - daysInMonth - firstDay + 1, month: currentMonth + 1, year: currentYear, other: true });
+  }
+
+  const rows = cells.length / 7;
+  for (let r = 0; r < rows; r++) {
+    const row = document.createElement('div');
+    row.className = 'cal-row';
+    for (let c = 0; c < 7; c++) {
+      const cell = cells[r * 7 + c];
+      const isToday = !cell.other && cell.day === today.getDate() && currentMonth === today.getMonth() && currentYear === today.getFullYear();
+      const key = getKey(cell.other ? (cell.month < 0 ? currentYear-1 : cell.month > 11 ? currentYear+1 : currentYear) : currentYear, cell.month < 0 ? 11 : cell.month > 11 ? 0 : cell.month, cell.day);
+      const events = EVENTS[getKey(currentYear, currentMonth, cell.day)] || [];
+
+      const div = document.createElement('div');
+      div.className = 'cal-cell' + (cell.other ? ' other-month' : '') + (isToday ? ' today' : '');
+
+      // Header
+      const hdr = document.createElement('div');
+      hdr.className = 'cell-header';
+      const dn = document.createElement('div');
+      dn.className = 'date-num' + (isToday ? ' today-num' : '') + (cell.other ? ' other-month-num' : '');
+      dn.textContent = cell.day;
+      hdr.appendChild(dn);
+      div.appendChild(hdr);
+
+      if (!cell.other && events.length > 0) {
+        // Row 1: first event full width
+        appendEventRow(div, [events[0]], 1, cell);
+        // Row 2: events 1-2 side by side
+        if (events.length > 1) appendEventRow(div, events.slice(1, 3), 2, cell);
+        // Row 3: events 3-5 split
+        if (events.length > 3) appendEventRow(div, events.slice(3, 5), 3, cell);
+        // Excess
+        const shown = Math.min(events.length, 5);
+        if (events.length > shown) {
+          const ex = document.createElement('div');
+          ex.className = 'excess-indicator';
+          ex.textContent = `+${events.length - shown} more`;
+          div.appendChild(ex);
+        }
+      }
+
+      row.appendChild(div);
+    }
+    grid.appendChild(row);
+  }
+}
+
+function appendEventRow(parent, evts, rowNum, cell) {
+  const row = document.createElement('div');
+  row.className = 'event-row';
+  evts.forEach(ev => {
+    const pill = document.createElement('div');
+    pill.className = `event-pill ${ev.color}`;
+    pill.style.flex = '1 1 0';
+    pill.style.minWidth = '0';
+
+    const name = document.createElement('span');
+    name.className = 'event-name';
+    name.textContent = ev.name;
+    pill.appendChild(name);
+
+    if (rowNum === 1 && ev.time) {
+      const time = document.createElement('span');
+      time.className = 'event-time';
+      time.textContent = ev.time;
+      pill.appendChild(time);
+    }
+
+    pill.addEventListener('click', (e) => {
+      e.stopPropagation();
+      showPopup(e, ev, cell);
+    });
+
+    row.appendChild(pill);
+  });
+  parent.appendChild(row);
+}
+
+function showPopup(e, ev, cell) {
+  // Deselect previous
+  if (selectedPill) selectedPill.classList.remove('selected');
+  selectedPill = e.currentTarget;
+  selectedPill.classList.add('selected');
+
+  const popup = document.getElementById('detailPopup');
+  const backdrop = document.getElementById('popupBackdrop');
+  const details = EVENT_DETAILS[ev.name] || EVENT_DETAILS['Morning Yoga Reset'];
+
+  // Populate
+  document.getElementById('popupTitle').textContent = ev.name;
+  document.getElementById('popupDot').style.background = DOT_COLORS[ev.color] || '#f43f5e';
+  document.getElementById('popupDate').textContent = details.date;
+  document.getElementById('popupTime').textContent = details.time;
+  document.getElementById('popupInstructor').textContent = details.instructor;
+  document.getElementById('popupVenue').textContent = details.venue;
+  document.getElementById('popupBooked').textContent = details.booked;
+  document.getElementById('popupTotal').textContent = `/ ${details.total}`;
+  document.getElementById('popupAvail').textContent = details.total - details.booked;
+  const pct = Math.round((details.booked / details.total) * 100);
+  document.getElementById('popupBar').style.width = pct + '%';
+
+  // Position popup near click
+  const rect = e.currentTarget.getBoundingClientRect();
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const pw = 320, ph = 380;
+
+  let left = rect.right + 8;
+  let top = rect.top;
+  if (left + pw > vw - 16) left = rect.left - pw - 8;
+  if (top + ph > vh - 16) top = vh - ph - 16;
+  if (top < 8) top = 8;
+  if (left < 8) left = 8;
+
+  popup.style.left = left + 'px';
+  popup.style.top = top + 'px';
+
+  popup.classList.add('visible');
+  backdrop.classList.add('visible');
+  document.getElementById('popupBackdrop').classList.add('visible');
+}
+
+function closePopup() {
+  document.getElementById('detailPopup').classList.remove('visible');
+  document.getElementById('popupBackdrop').classList.remove('visible');
+  if (selectedPill) { selectedPill.classList.remove('selected'); selectedPill = null; }
+}
+
+function changeMonth(dir) {
+  currentMonth += dir;
+  if (currentMonth < 0) { currentMonth = 11; currentYear--; }
+  if (currentMonth > 11) { currentMonth = 0; currentYear++; }
+  closePopup();
+  buildCalendar();
+}
+
+// Close popup on escape
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closePopup(); });
+
+buildCalendar();
+</script>
+</body>
+</html>

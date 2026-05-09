@@ -1,0 +1,62 @@
+Collection,Variable,Type,Light,Dark
+Color & Surface,border/default,COLOR,#e2e8ea,"rgba(161,189,198,0.15)"
+Color & Surface,border/medium,COLOR,"rgba(62,83,91,0.20)","rgba(161,189,198,0.20)"
+Color & Surface,border/strong,COLOR,#cdd5d9,#3e535b
+Color & Surface,color/danger,COLOR,#d41840,#d41840
+Color & Surface,color/danger-on,COLOR,#b80e2a,#f06b6b
+Color & Surface,color/danger-pressed,COLOR,#9a0a22,#9a0a22
+Color & Surface,color/info,COLOR,#00bcc2,#00bcc2
+Color & Surface,color/info-on,COLOR,#007074,#007074
+Color & Surface,color/ink,COLOR,#0a0e0f,#0a0e0f
+Color & Surface,color/neutral,COLOR,#597179,#597179
+Color & Surface,color/primary,COLOR,#00c28a,#00c28a
+Color & Surface,color/primary-hover,COLOR,#00b07c,#00b07c
+Color & Surface,color/primary-pressed,COLOR,#007060,#007060
+Color & Surface,color/success,COLOR,#00c28a,#00c28a
+Color & Surface,color/warning,COLOR,#ffce00,#ffce00
+Color & Surface,color/warning-on,COLOR,#7a6000,#c9a300
+Color & Surface,color/white,COLOR,#ffffff,#ffffff
+Color & Surface,surface/canvas,COLOR,#f0f3f5,#0a0e0f
+Color & Surface,surface/card,COLOR,#ffffff,#182023
+Color & Surface,surface/secondary,COLOR,#dfe9ec,#29373d
+Color & Surface,surface/tertiary,COLOR,#a1bdc6,#3e535b
+Color & Surface,text/disabled,COLOR,"rgba(0,0,0,0.4)","rgba(0,0,0,0.4)"
+Color & Surface,text/muted,COLOR,#597179,#a1bdc6
+Color & Surface,text/primary,COLOR,#182023,#dfe9ec
+Color & Surface,text/reversed,COLOR,#ffffff,#0a0e0f
+Color & Surface,text/secondary,COLOR,#3e535b,#dfe9ec
+Color & Surface,text/tertiary,COLOR,#506771,#6e8b94
+Numeric,fontSize/2xl,FLOAT,22.0,22.0
+Numeric,fontSize/2xs,FLOAT,9.0,9.0
+Numeric,fontSize/base,FLOAT,13.0,13.0
+Numeric,fontSize/lg,FLOAT,15.0,15.0
+Numeric,fontSize/md,FLOAT,14.0,14.0
+Numeric,fontSize/micro,FLOAT,10.0,10.0
+Numeric,fontSize/sm,FLOAT,12.0,12.0
+Numeric,fontSize/xl,FLOAT,18.0,18.0
+Numeric,fontSize/xs,FLOAT,11.0,11.0
+Numeric,radius/2xl,FLOAT,16.0,16.0
+Numeric,radius/lg,FLOAT,8.0,8.0
+Numeric,radius/md,FLOAT,6.0,6.0
+Numeric,radius/pill,FLOAT,999.0,999.0
+Numeric,radius/sm,FLOAT,4.0,4.0
+Numeric,radius/xl,FLOAT,10.0,10.0
+Numeric,radius/xs,FLOAT,2.0,2.0
+Numeric,spacing/0,FLOAT,0.0,0.0
+Numeric,spacing/space-1,FLOAT,4.0,4.0
+Numeric,spacing/space-10,FLOAT,40.0,40.0
+Numeric,spacing/space-12,FLOAT,48.0,48.0
+Numeric,spacing/space-16,FLOAT,64.0,64.0
+Numeric,spacing/space-2,FLOAT,8.0,8.0
+Numeric,spacing/space-20,FLOAT,80.0,80.0
+Numeric,spacing/space-24,FLOAT,96.0,96.0
+Numeric,spacing/space-3,FLOAT,12.0,12.0
+Numeric,spacing/space-4,FLOAT,16.0,16.0
+Numeric,spacing/space-5,FLOAT,20.0,20.0
+Numeric,spacing/space-6,FLOAT,24.0,24.0
+Numeric,spacing/space-8,FLOAT,32.0,32.0
+Type,font/family,STRING,Fira Sans,Fira Sans
+Type,fontWeight/bold,STRING,Bold,Bold
+Type,fontWeight/medium,STRING,Medium,Medium
+Type,fontWeight/regular,STRING,Regular,Regular
+Type,fontWeight/semiBold,STRING,Semi Bold,Semi Bold

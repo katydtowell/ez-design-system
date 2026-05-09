@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Color · EZFacility Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/ezf.css">
+<link rel="stylesheet" href="../assets/css/m3-shell.css">
+</head>
+<body class="m3" data-page="styles-color" data-family="styles" data-root="../">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="m3-topbar" role="banner">
+  <button class="m3-tb-mob" aria-label="Open navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  <a class="m3-tb-brand" href="../index.html">
+    <img class="m3-tb-mark" src="../assets/img/logos/ezfacility-mark-icon.svg" alt="EZFacility" width="28" height="28" />
+    <span><span class="m3-tb-name">EZFacility</span><span class="m3-tb-sub">Design System</span></span>
+  </a>
+  <nav class="m3-tb-nav" aria-label="Primary">
+    <a data-family="foundations" href="../foundations/overview.html">Foundations</a>
+    <a data-family="styles"      href="../styles/overview.html">Styles</a>
+    <a data-family="components"  href="../components/overview.html">Components</a>
+  </nav>
+  <div class="m3-tb-spacer"></div>
+
+  <div class="m3-toolkit" id="toolkitWrap">
+    <button class="ezf-btn btn-p btn-lg m3-toolkit-btn" id="toolkitBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="toolkitMenu">
+      Get the toolkit
+      <svg class="m3-toolkit-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="m3-toolkit-menu" id="toolkitMenu" role="menu" aria-labelledby="toolkitBtn" hidden>
+      <a class="m3-toolkit-item" role="menuitem" href="https://www.figma.com/design/YQziCQdvyooW4Nnu21WTlh/EZ-Facility-Design-System?node-id=10-3&t=XO4UO27DhNJaAQ96-1" target="_blank" rel="noopener noreferrer">
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 38 57" fill="none" aria-hidden="true"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1ABCFE"/><path d="M0 47.5a9.5 9.5 0 0 1 9.5-9.5H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Figma library</span>
+          <span class="m3-toolkit-sub">Components, variables, examples</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
+      </a>
+      <button class="m3-toolkit-item" role="menuitem" type="button" data-toolkit-action="icon-pack">
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/><circle cx="11" cy="11" r="2"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Icon pack</span>
+          <span class="m3-toolkit-sub">All Streamline Light SVGs · password required</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg></span>
+      </button>
+      <a class="m3-toolkit-item" role="menuitem" href="../assets/downloads/ezfacility-logos-svg.zip" download>
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M7 14h2M11 14h2M15 14h2"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Logo pack — SVGs</span>
+          <span class="m3-toolkit-sub">All 12 variants · vector · 18 KB</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+      </a>
+      <a class="m3-toolkit-item" role="menuitem" href="../assets/downloads/ezfacility-logos-png.zip" download>
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="1.5" fill="currentColor"/><path d="m21 16-4.5-5L9 21"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Logo pack — PNGs</span>
+          <span class="m3-toolkit-sub">1×, 2× &amp; 3× of every variant · 286 KB</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+      </a>
+      <a class="m3-toolkit-item" role="menuitem" href="../assets/downloads/ezfacility-figma-variables.zip" download>
+        <span class="m3-toolkit-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="3"/><circle cx="12" cy="12" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/></svg></span>
+        <span class="m3-toolkit-text">
+          <span class="m3-toolkit-title">Variables (Figma format)</span>
+          <span class="m3-toolkit-sub">4 JSON files · matches Figma's native importer · IMPORT-INSTRUCTIONS.txt inside</span>
+        </span>
+        <span class="m3-toolkit-arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+      </a>
+    </div>
+  </div>
+</header>
+<div class="m3-mob-overlay" aria-hidden="true"></div>
+<div class="m3-shell">
+  <aside class="m3-side" aria-label="Sidebar"><nav class="m3-nav" aria-label="Main">
+  <div class="m3-side-search" role="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+    <input type="search" placeholder="Search documentation" />
+  </div>
+  <a class="m3-nav-item" data-page="home" href="../index.html"><span class="m3-nav-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 12 3l9 9"/><path d="M5 10v10h14V10"/></svg></span>Get started</a>
+  <div class="m3-nav-collapsible" data-open="true">
+    <div class="m3-nav-grouphd"><span>Foundations</span><span class="m3-nav-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg></span></div>
+    <div class="m3-nav-sub">
+      <a class="m3-nav-item" data-page="foundations-overview" href="../foundations/overview.html">Overview</a>
+      <a class="m3-nav-item" data-page="foundations-accessibility" href="../foundations/accessibility.html">Accessibility</a>
+      <a class="m3-nav-item" data-page="foundations-adaptive" href="../foundations/adaptive-design.html">Adaptive design</a>
+      <a class="m3-nav-item" data-page="foundations-customization" href="../foundations/customization.html">Customization</a>
+      <a class="m3-nav-item" data-page="foundations-tokens" href="../foundations/design-tokens.html">Design tokens</a>
+      <a class="m3-nav-item" data-page="foundations-interaction" href="../foundations/interaction-states.html">Interaction states</a>
+      <a class="m3-nav-item" data-page="foundations-layout" href="../foundations/layout.html">Layout</a>
+      <a class="m3-nav-item" data-page="foundations-logo" href="../foundations/logo.html">Logo &amp; brand mark</a>
+    </div>
+  </div>
+  <div class="m3-nav-collapsible" data-open="true">
+    <div class="m3-nav-grouphd"><span>Styles</span><span class="m3-nav-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg></span></div>
+    <div class="m3-nav-sub">
+      <a class="m3-nav-item" data-page="styles-overview" href="../styles/overview.html">Overview</a>
+      <a class="m3-nav-item active" data-page="styles-color" href="../styles/color.html">Color</a>
+      <a class="m3-nav-item" data-page="styles-elevation" href="../styles/elevation.html">Elevation</a>
+      <a class="m3-nav-item" data-page="styles-icons" href="../styles/icons.html">Icons</a>
+      <a class="m3-nav-item" data-page="styles-motion" href="../styles/motion.html">Motion</a>
+      <a class="m3-nav-item" data-page="styles-shape" href="../styles/shape.html">Shape</a>
+      <a class="m3-nav-item" data-page="styles-typography" href="../styles/typography.html">Typography</a>
+    </div>
+  </div>
+  <div class="m3-nav-collapsible" data-open="true">
+    <div class="m3-nav-grouphd"><span>Components</span><span class="m3-nav-caret"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg></span></div>
+    <div class="m3-nav-sub">
+      <a class="m3-nav-item" data-page="comp-overview" href="../components/overview.html">Overview</a>
+      <a class="m3-nav-item" data-page="comp-accordion" href="../components/accordion.html">Accordion</a>
+      <a class="m3-nav-item" data-page="comp-badges" href="../components/badges.html">Badges</a>
+      <a class="m3-nav-item" data-page="comp-banners" href="../components/banners.html">Banners</a>
+      <a class="m3-nav-item" data-page="comp-breadcrumbs" href="../components/breadcrumbs.html">Breadcrumbs</a>
+      <a class="m3-nav-item" data-page="comp-buttons" href="../components/buttons.html">Buttons</a>
+      <a class="m3-nav-item" data-page="comp-cards" href="../components/cards.html">Cards</a>
+      <a class="m3-nav-item" data-page="comp-datetime" href="../components/date-time-pickers.html">Date &amp; time pickers</a>
+      <a class="m3-nav-item" data-page="comp-dialogs" href="../components/dialogs.html">Dialogs</a>
+      <a class="m3-nav-item" data-page="comp-dropdowns" href="../components/dropdown-menus.html">Dropdown menus</a>
+      <a class="m3-nav-item" data-page="comp-empty" href="../components/empty-states.html">Empty states</a>
+      <a class="m3-nav-item" data-page="comp-fileupload" href="../components/file-upload.html">File upload</a>
+      <a class="m3-nav-item" data-page="comp-forms" href="../components/forms.html">Form elements</a>
+      <a class="m3-nav-item" data-page="comp-loading" href="../components/loading-indicators.html">Loading indicators</a>
+      <a class="m3-nav-item" data-page="comp-navigation" href="../components/navigation.html">Navigation</a>
+      <a class="m3-nav-item" data-page="comp-pagination" href="../components/pagination.html">Pagination</a>
+      <a class="m3-nav-item" data-page="comp-panels" href="../components/side-panels.html">Side panels</a>
+      <a class="m3-nav-item" data-page="comp-stepper" href="../components/steppers.html">Steppers</a>
+      <a class="m3-nav-item" data-page="comp-tables" href="../components/tables.html">Tables &amp; grids</a>
+      <a class="m3-nav-item" data-page="comp-tabs" href="../components/tabs.html">Tabs</a>
+      <a class="m3-nav-item" data-page="comp-toasts" href="../components/toasts-alerts.html">Toasts &amp; alerts</a>
+      <a class="m3-nav-item" data-page="comp-toggle" href="../components/toggle-switch.html">Toggle / switch</a>
+      <a class="m3-nav-item" data-page="comp-tooltip" href="../components/tooltip-popover.html">Tooltip &amp; popover</a>
+    </div>
+  </div>
+</nav></aside>
+  <main class="m3-main" id="main">
+    <div class="m3-main-in">
+      <div class="m3-content">
+        <nav class="m3-bc" aria-label="Breadcrumb">
+  <a href="../index.html">EZFacility</a>
+  <span class="m3-bc-sep">›</span>
+  <a href="../styles/overview.html">Styles</a>
+  <span class="m3-bc-sep">›</span>
+  <span class="m3-bc-cur">Color</span>
+</nav>
+        <header class="m3-hero">
+  <span class="m3-hero-eyebrow">Styles</span>
+  <h1 class="m3-hero-title">Color</h1>
+  <p class="m3-hero-lede">Brand teal as the single primary accent, plus a calibrated neutral ramp and status palette that adapts to dark and light surfaces.</p>
+</header>
+        <section class="m3-section" id="colors-spec">
+
+      <div class="sec-hd">
+        <div class="sec-tag">01 — Foundation</div>
+        <h2 class="m3-h2 sec-title">Colors &amp; Tokens</h2>
+        <p class="sec-desc">A teal-grey palette with dark-first semantics. Two modes (Dark / Light) share the same token names — swap the mode to retheme the entire product.</p>
+      </div>
+      <div class="card">
+        <div class="card-title">Brand color</div>
+        <div class="sw-group"><div class="sw-group-lbl">Brand</div><div class="swatches"><div class="sw" onclick="copy('#00c28a')" title="primary">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#597179')" title="neutral">
+              <div class="sw-color" style="background:#597179"></div>
+              <span class="sw-name">neutral</span>
+              <span class="sw-val">#597179</span>
+            </div><div class="sw" onclick="copy('#ffffff')" title="white">
+              <div class="sw-color" style="background:#ffffff"></div>
+              <span class="sw-name">white</span>
+              <span class="sw-val">#ffffff</span>
+            </div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Validation colors</div>
+        <div class="sw-group"><div class="sw-group-lbl">Validation</div><div class="swatches"><div class="sw" onclick="copy('#00c28a')" title="Success">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">Success</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#d41840')" title="Danger">
+              <div class="sw-color" style="background:#d41840"></div>
+              <span class="sw-name">Danger</span>
+              <span class="sw-val">#d41840</span>
+            </div><div class="sw" onclick="copy('#ffce00')" title="Warning">
+              <div class="sw-color" style="background:#ffce00"></div>
+              <span class="sw-name">Warning</span>
+              <span class="sw-val">#ffce00</span>
+            </div><div class="sw" onclick="copy('#00bcc2')" title="Info">
+              <div class="sw-color" style="background:#00bcc2"></div>
+              <span class="sw-name">Info</span>
+              <span class="sw-val">#00bcc2</span>
+            </div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Dark mode palette</div>
+        <div class="sw-group"><div class="sw-group-lbl">surface</div><div class="swatches"><div class="sw" onclick="copy('#0a0e0f')" title="surface/bg">
+              <div class="sw-color" style="background:#0a0e0f"></div>
+              <span class="sw-name">bg</span>
+              <span class="sw-val">#0a0e0f</span>
+            </div><div class="sw" onclick="copy('#182023')" title="surface/primary">
+              <div class="sw-color" style="background:#182023"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#182023</span>
+            </div><div class="sw" onclick="copy('#29373d')" title="surface/secondary">
+              <div class="sw-color" style="background:#29373d"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#29373d</span>
+            </div><div class="sw" onclick="copy('#3e535b')" title="surface/tertiary">
+              <div class="sw-color" style="background:#3e535b"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#3e535b</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">text</div><div class="swatches"><div class="sw" onclick="copy('#dfe9ec')" title="text/primary">
+              <div class="sw-color" style="background:#dfe9ec"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#dfe9ec</span>
+            </div><div class="sw" onclick="copy('#dfe9ec')" title="text/secondary">
+              <div class="sw-color" style="background:#dfe9ec"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#dfe9ec</span>
+            </div><div class="sw" onclick="copy('#a1bdc6')" title="text/tertiary">
+              <div class="sw-color" style="background:#a1bdc6"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#a1bdc6</span>
+            </div><div class="sw" onclick="copy('#6e8b94')" title="text/disabled">
+              <div class="sw-color" style="background:#6e8b94"></div>
+              <span class="sw-name">disabled</span>
+              <span class="sw-val">#6e8b94</span>
+            </div><div class="sw" onclick="copy('#f06b6b')" title="text/danger">
+              <div class="sw-color" style="background:#f06b6b"></div>
+              <span class="sw-name">danger</span>
+              <span class="sw-val">#f06b6b</span>
+            </div><div class="sw" onclick="copy('#00c28a')" title="text/success">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">success</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#0a0e0f')" title="text/reversed">
+              <div class="sw-color" style="background:#0a0e0f"></div>
+              <span class="sw-name">reversed</span>
+              <span class="sw-val">#0a0e0f</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">outline</div><div class="swatches"><div class="sw" onclick="copy('#a1bdc6')" title="outline/primary">
+              <div class="sw-color" style="background:#a1bdc6"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#a1bdc6</span>
+            </div><div class="sw" onclick="copy('#6e8b94')" title="outline/secondary">
+              <div class="sw-color" style="background:#6e8b94"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#6e8b94</span>
+            </div><div class="sw" onclick="copy('#3e535b')" title="outline/tertiary">
+              <div class="sw-color" style="background:#3e535b"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#3e535b</span>
+            </div><div class="sw" onclick="copy('#00c28a')" title="outline/action">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">action</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#d41840')" title="outline/danger">
+              <div class="sw-color" style="background:#d41840"></div>
+              <span class="sw-name">danger</span>
+              <span class="sw-val">#d41840</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">icon</div><div class="swatches"><div class="sw" onclick="copy('#f0f6f8')" title="icon/primary">
+              <div class="sw-color" style="background:#f0f6f8"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#f0f6f8</span>
+            </div><div class="sw" onclick="copy('#6e8b94')" title="icon/secondary">
+              <div class="sw-color" style="background:#6e8b94"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#6e8b94</span>
+            </div><div class="sw" onclick="copy('#29373d')" title="icon/tertiary">
+              <div class="sw-color" style="background:#29373d"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#29373d</span>
+            </div><div class="sw" onclick="copy('#ffffff')" title="icon/reversed">
+              <div class="sw-color" style="background:#ffffff"></div>
+              <span class="sw-name">reversed</span>
+              <span class="sw-val">#ffffff</span>
+            </div><div class="sw" onclick="copy('#00c28a')" title="icon/action">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">action</span>
+              <span class="sw-val">#00c28a</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">container</div><div class="swatches"><div class="sw" onclick="copy('#00c28a')" title="container/action">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">action</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#3e535b')" title="container/muted">
+              <div class="sw-color" style="background:#3e535b"></div>
+              <span class="sw-name">muted</span>
+              <span class="sw-val">#3e535b</span>
+            </div><div class="sw" onclick="copy('#00bcc2')" title="container/info">
+              <div class="sw-color" style="background:#00bcc2"></div>
+              <span class="sw-name">info</span>
+              <span class="sw-val">#00bcc2</span>
+            </div><div class="sw" onclick="copy('#ffce00')" title="container/warning">
+              <div class="sw-color" style="background:#ffce00"></div>
+              <span class="sw-name">warning</span>
+              <span class="sw-val">#ffce00</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">interactive</div><div class="swatches"><div class="sw" onclick="copy('rgba(161,189,198,0.08)')" title="interactive/hoverBg">
+              <div class="sw-color" style="background:rgba(161,189,198,0.08)"></div>
+              <span class="sw-name">hoverBg</span>
+              <span class="sw-val">rgba(161,189,198</span>
+            </div><div class="sw" onclick="copy('rgba(161,189,198,0.10)')" title="interactive/borderLight">
+              <div class="sw-color" style="background:rgba(161,189,198,0.10)"></div>
+              <span class="sw-name">borderLight</span>
+              <span class="sw-val">rgba(161,189,198</span>
+            </div><div class="sw" onclick="copy('rgba(161,189,198,0.20)')" title="interactive/borderMedium">
+              <div class="sw-color" style="background:rgba(161,189,198,0.20)"></div>
+              <span class="sw-name">borderMedium</span>
+              <span class="sw-val">rgba(161,189,198</span>
+            </div><div class="sw" onclick="copy('rgba(0,0,0,0.40)')" title="interactive/shadow">
+              <div class="sw-color" style="background:rgba(0,0,0,0.40)"></div>
+              <span class="sw-name">shadow</span>
+              <span class="sw-val">rgba(0,0,0,0.40)</span>
+            </div><div class="sw" onclick="copy('rgba(0,0,0,0.55)')" title="interactive/backdrop">
+              <div class="sw-color" style="background:rgba(0,0,0,0.55)"></div>
+              <span class="sw-name">backdrop</span>
+              <span class="sw-val">rgba(0,0,0,0.55)</span>
+            </div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Light mode palette</div>
+        <div class="sw-group"><div class="sw-group-lbl">surface</div><div class="swatches"><div class="sw" onclick="copy('#dfe9ec')" title="surface/bg">
+              <div class="sw-color" style="background:#dfe9ec"></div>
+              <span class="sw-name">bg</span>
+              <span class="sw-val">#dfe9ec</span>
+            </div><div class="sw" onclick="copy('#ffffff')" title="surface/primary">
+              <div class="sw-color" style="background:#ffffff"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#ffffff</span>
+            </div><div class="sw" onclick="copy('#dfe9ec')" title="surface/secondary">
+              <div class="sw-color" style="background:#dfe9ec"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#dfe9ec</span>
+            </div><div class="sw" onclick="copy('#a1bdc6')" title="surface/tertiary">
+              <div class="sw-color" style="background:#a1bdc6"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#a1bdc6</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">text</div><div class="swatches"><div class="sw" onclick="copy('#182023')" title="text/primary">
+              <div class="sw-color" style="background:#182023"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#182023</span>
+            </div><div class="sw" onclick="copy('#3e535b')" title="text/secondary">
+              <div class="sw-color" style="background:#3e535b"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#3e535b</span>
+            </div><div class="sw" onclick="copy('#597179')" title="text/tertiary">
+              <div class="sw-color" style="background:#597179"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#597179</span>
+            </div><div class="sw" onclick="copy('#a1bdc6')" title="text/disabled">
+              <div class="sw-color" style="background:#a1bdc6"></div>
+              <span class="sw-name">disabled</span>
+              <span class="sw-val">#a1bdc6</span>
+            </div><div class="sw" onclick="copy('#d41840')" title="text/danger">
+              <div class="sw-color" style="background:#d41840"></div>
+              <span class="sw-name">danger</span>
+              <span class="sw-val">#d41840</span>
+            </div><div class="sw" onclick="copy('#00c28a')" title="text/success">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">success</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#ffffff')" title="text/reversed">
+              <div class="sw-color" style="background:#ffffff"></div>
+              <span class="sw-name">reversed</span>
+              <span class="sw-val">#ffffff</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">outline</div><div class="swatches"><div class="sw" onclick="copy('#506771')" title="outline/primary">
+              <div class="sw-color" style="background:#506771"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#506771</span>
+            </div><div class="sw" onclick="copy('#a1bdc6')" title="outline/secondary">
+              <div class="sw-color" style="background:#a1bdc6"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#a1bdc6</span>
+            </div><div class="sw" onclick="copy('#dfe9ec')" title="outline/tertiary">
+              <div class="sw-color" style="background:#dfe9ec"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#dfe9ec</span>
+            </div><div class="sw" onclick="copy('#00c28a')" title="outline/action">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">action</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#d41840')" title="outline/danger">
+              <div class="sw-color" style="background:#d41840"></div>
+              <span class="sw-name">danger</span>
+              <span class="sw-val">#d41840</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">icon</div><div class="swatches"><div class="sw" onclick="copy('#182023')" title="icon/primary">
+              <div class="sw-color" style="background:#182023"></div>
+              <span class="sw-name">primary</span>
+              <span class="sw-val">#182023</span>
+            </div><div class="sw" onclick="copy('#597179')" title="icon/secondary">
+              <div class="sw-color" style="background:#597179"></div>
+              <span class="sw-name">secondary</span>
+              <span class="sw-val">#597179</span>
+            </div><div class="sw" onclick="copy('#a1bdc6')" title="icon/tertiary">
+              <div class="sw-color" style="background:#a1bdc6"></div>
+              <span class="sw-name">tertiary</span>
+              <span class="sw-val">#a1bdc6</span>
+            </div><div class="sw" onclick="copy('#ffffff')" title="icon/reversed">
+              <div class="sw-color" style="background:#ffffff"></div>
+              <span class="sw-name">reversed</span>
+              <span class="sw-val">#ffffff</span>
+            </div><div class="sw" onclick="copy('#00c28a')" title="icon/action">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">action</span>
+              <span class="sw-val">#00c28a</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">container</div><div class="swatches"><div class="sw" onclick="copy('#00c28a')" title="container/action">
+              <div class="sw-color" style="background:#00c28a"></div>
+              <span class="sw-name">action</span>
+              <span class="sw-val">#00c28a</span>
+            </div><div class="sw" onclick="copy('#597179')" title="container/muted">
+              <div class="sw-color" style="background:#597179"></div>
+              <span class="sw-name">muted</span>
+              <span class="sw-val">#597179</span>
+            </div><div class="sw" onclick="copy('#00bcc2')" title="container/info">
+              <div class="sw-color" style="background:#00bcc2"></div>
+              <span class="sw-name">info</span>
+              <span class="sw-val">#00bcc2</span>
+            </div><div class="sw" onclick="copy('#ffce00')" title="container/warning">
+              <div class="sw-color" style="background:#ffce00"></div>
+              <span class="sw-name">warning</span>
+              <span class="sw-val">#ffce00</span>
+            </div></div></div><div class="sw-group"><div class="sw-group-lbl">interactive</div><div class="swatches"><div class="sw" onclick="copy('rgba(62,83,91,0.08)')" title="interactive/hoverBg">
+              <div class="sw-color" style="background:rgba(62,83,91,0.08)"></div>
+              <span class="sw-name">hoverBg</span>
+              <span class="sw-val">rgba(62,83,91,0.</span>
+            </div><div class="sw" onclick="copy('rgba(62,83,91,0.10)')" title="interactive/borderLight">
+              <div class="sw-color" style="background:rgba(62,83,91,0.10)"></div>
+              <span class="sw-name">borderLight</span>
+              <span class="sw-val">rgba(62,83,91,0.</span>
+            </div><div class="sw" onclick="copy('rgba(62,83,91,0.20)')" title="interactive/borderMedium">
+              <div class="sw-color" style="background:rgba(62,83,91,0.20)"></div>
+              <span class="sw-name">borderMedium</span>
+              <span class="sw-val">rgba(62,83,91,0.</span>
+            </div><div class="sw" onclick="copy('rgba(0,0,0,0.12)')" title="interactive/shadow">
+              <div class="sw-color" style="background:rgba(0,0,0,0.12)"></div>
+              <span class="sw-name">shadow</span>
+              <span class="sw-val">rgba(0,0,0,0.12)</span>
+            </div><div class="sw" onclick="copy('rgba(0,0,0,0.35)')" title="interactive/backdrop">
+              <div class="sw-color" style="background:rgba(0,0,0,0.35)"></div>
+              <span class="sw-name">backdrop</span>
+              <span class="sw-val">rgba(0,0,0,0.35)</span>
+            </div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Token reference — Dark / Light values</div>
+        <div style="overflow-x:auto">
+        <table class="tok-tbl">
+          <thead><tr><th>Token</th><th>Dark value</th><th>Light value</th></tr></thead>
+          <tbody><tr><td><code class="tok-name">surface/bg</code></td><td><span class="tok-chip" style="background:#0a0e0f"></span>#0a0e0f</td><td><span class="tok-chip" style="background:#dfe9ec;border:1px solid #ccc"></span>#dfe9ec</td></tr><tr><td><code class="tok-name">surface/primary</code></td><td><span class="tok-chip" style="background:#182023"></span>#182023</td><td><span class="tok-chip" style="background:#ffffff;border:1px solid #ccc"></span>#ffffff</td></tr><tr><td><code class="tok-name">surface/secondary</code></td><td><span class="tok-chip" style="background:#29373d"></span>#29373d</td><td><span class="tok-chip" style="background:#dfe9ec;border:1px solid #ccc"></span>#dfe9ec</td></tr><tr><td><code class="tok-name">surface/tertiary</code></td><td><span class="tok-chip" style="background:#3e535b"></span>#3e535b</td><td><span class="tok-chip" style="background:#a1bdc6;border:1px solid #ccc"></span>#a1bdc6</td></tr><tr><td><code class="tok-name">text/primary</code></td><td><span class="tok-chip" style="background:#dfe9ec"></span>#dfe9ec</td><td><span class="tok-chip" style="background:#182023;border:1px solid #ccc"></span>#182023</td></tr><tr><td><code class="tok-name">text/secondary</code></td><td><span class="tok-chip" style="background:#dfe9ec"></span>#dfe9ec</td><td><span class="tok-chip" style="background:#3e535b;border:1px solid #ccc"></span>#3e535b</td></tr><tr><td><code class="tok-name">text/tertiary</code></td><td><span class="tok-chip" style="background:#a1bdc6"></span>#a1bdc6</td><td><span class="tok-chip" style="background:#597179;border:1px solid #ccc"></span>#597179</td></tr><tr><td><code class="tok-name">text/disabled</code></td><td><span class="tok-chip" style="background:#6e8b94"></span>#6e8b94</td><td><span class="tok-chip" style="background:#a1bdc6;border:1px solid #ccc"></span>#a1bdc6</td></tr><tr><td><code class="tok-name">text/danger</code></td><td><span class="tok-chip" style="background:#f06b6b"></span>#f06b6b</td><td><span class="tok-chip" style="background:#d41840;border:1px solid #ccc"></span>#d41840</td></tr><tr><td><code class="tok-name">text/success</code></td><td><span class="tok-chip" style="background:#00c28a"></span>#00c28a</td><td><span class="tok-chip" style="background:#00c28a;border:1px solid #ccc"></span>#00c28a</td></tr><tr><td><code class="tok-name">text/reversed</code></td><td><span class="tok-chip" style="background:#0a0e0f"></span>#0a0e0f</td><td><span class="tok-chip" style="background:#ffffff;border:1px solid #ccc"></span>#ffffff</td></tr><tr><td><code class="tok-name">outline/primary</code></td><td><span class="tok-chip" style="background:#a1bdc6"></span>#a1bdc6</td><td><span class="tok-chip" style="background:#506771;border:1px solid #ccc"></span>#506771</td></tr><tr><td><code class="tok-name">outline/secondary</code></td><td><span class="tok-chip" style="background:#6e8b94"></span>#6e8b94</td><td><span class="tok-chip" style="background:#a1bdc6;border:1px solid #ccc"></span>#a1bdc6</td></tr><tr><td><code class="tok-name">outline/tertiary</code></td><td><span class="tok-chip" style="background:#3e535b"></span>#3e535b</td><td><span class="tok-chip" style="background:#dfe9ec;border:1px solid #ccc"></span>#dfe9ec</td></tr><tr><td><code class="tok-name">outline/action</code></td><td><span class="tok-chip" style="background:#00c28a"></span>#00c28a</td><td><span class="tok-chip" style="background:#00c28a;border:1px solid #ccc"></span>#00c28a</td></tr><tr><td><code class="tok-name">outline/danger</code></td><td><span class="tok-chip" style="background:#d41840"></span>#d41840</td><td><span class="tok-chip" style="background:#d41840;border:1px solid #ccc"></span>#d41840</td></tr><tr><td><code class="tok-name">icon/primary</code></td><td><span class="tok-chip" style="background:#f0f6f8"></span>#f0f6f8</td><td><span class="tok-chip" style="background:#182023;border:1px solid #ccc"></span>#182023</td></tr><tr><td><code class="tok-name">icon/secondary</code></td><td><span class="tok-chip" style="background:#6e8b94"></span>#6e8b94</td><td><span class="tok-chip" style="background:#597179;border:1px solid #ccc"></span>#597179</td></tr><tr><td><code class="tok-name">icon/tertiary</code></td><td><span class="tok-chip" style="background:#29373d"></span>#29373d</td><td><span class="tok-chip" style="background:#a1bdc6;border:1px solid #ccc"></span>#a1bdc6</td></tr><tr><td><code class="tok-name">icon/reversed</code></td><td><span class="tok-chip" style="background:#ffffff"></span>#ffffff</td><td><span class="tok-chip" style="background:#ffffff;border:1px solid #ccc"></span>#ffffff</td></tr><tr><td><code class="tok-name">icon/action</code></td><td><span class="tok-chip" style="background:#00c28a"></span>#00c28a</td><td><span class="tok-chip" style="background:#00c28a;border:1px solid #ccc"></span>#00c28a</td></tr><tr><td><code class="tok-name">container/action</code></td><td><span class="tok-chip" style="background:#00c28a"></span>#00c28a</td><td><span class="tok-chip" style="background:#00c28a;border:1px solid #ccc"></span>#00c28a</td></tr><tr><td><code class="tok-name">container/muted</code></td><td><span class="tok-chip" style="background:#3e535b"></span>#3e535b</td><td><span class="tok-chip" style="background:#597179;border:1px solid #ccc"></span>#597179</td></tr><tr><td><code class="tok-name">container/info</code></td><td><span class="tok-chip" style="background:#00bcc2"></span>#00bcc2</td><td><span class="tok-chip" style="background:#00bcc2;border:1px solid #ccc"></span>#00bcc2</td></tr><tr><td><code class="tok-name">container/warning</code></td><td><span class="tok-chip" style="background:#ffce00"></span>#ffce00</td><td><span class="tok-chip" style="background:#ffce00;border:1px solid #ccc"></span>#ffce00</td></tr><tr><td><code class="tok-name">interactive/hoverBg</code></td><td>rgba(161,189,198,0.08)</td><td>rgba(62,83,91,0.08)</td></tr><tr><td><code class="tok-name">interactive/borderLight</code></td><td>rgba(161,189,198,0.10)</td><td>rgba(62,83,91,0.10)</td></tr><tr><td><code class="tok-name">interactive/borderMedium</code></td><td>rgba(161,189,198,0.20)</td><td>rgba(62,83,91,0.20)</td></tr><tr><td><code class="tok-name">interactive/shadow</code></td><td>rgba(0,0,0,0.40)</td><td>rgba(0,0,0,0.12)</td></tr><tr><td><code class="tok-name">interactive/backdrop</code></td><td>rgba(0,0,0,0.55)</td><td>rgba(0,0,0,0.35)</td></tr></tbody>
+        </table>
+        </div>
+      </div>
+    
+</section>
+        <nav class="m3-pager" aria-label="Pagination">
+  <a class="m3-pager-link" href="../styles/overview.html"><span class="m3-pager-lbl">← Previous</span><span class="m3-pager-name">Overview</span></a>
+  <a class="m3-pager-link m3-pager-next" href="../styles/elevation.html"><span class="m3-pager-lbl">Next →</span><span class="m3-pager-name">Elevation</span></a>
+</nav>
+        <footer class="m3-foot">
+          <span>EZFacility Design System · v1.4</span>
+          <span>Built with Fira Sans · Streamline Light icons</span>
+        </footer>
+      </div>
+      <aside class="m3-toc" aria-label="On this page">
+        <div class="m3-toc-hd">On this page</div>
+        <ul class="m3-toc-list"></ul>
+      </aside>
+    </div>
+  </main>
+</div>
+<div class="toast-notif" id="copyNotif" role="status" aria-live="polite"></div>
+<script src="../assets/js/search-index.js"></script>
+<script src="../assets/js/shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,928 @@
+{
+  "global": {
+    "font": {
+      "family": {
+        "$type": "fontFamilies",
+        "$value": "Fira Sans"
+      }
+    },
+    "fontSize": {
+      "2xs": {
+        "$type": "fontSizes",
+        "$value": "9",
+        "$description": "Sidebar sub-labels"
+      },
+      "micro": {
+        "$type": "fontSizes",
+        "$value": "10",
+        "$description": "Eyebrow tags, micro labels"
+      },
+      "xs": {
+        "$type": "fontSizes",
+        "$value": "11",
+        "$description": "Table headers, badges, captions"
+      },
+      "sm": {
+        "$type": "fontSizes",
+        "$value": "12",
+        "$description": "Form labels, secondary text"
+      },
+      "base": {
+        "$type": "fontSizes",
+        "$value": "13",
+        "$description": "Body text, form inputs, table rows"
+      },
+      "md": {
+        "$type": "fontSizes",
+        "$value": "14",
+        "$description": "Large CTAs, modal titles, file-drop titles"
+      },
+      "lg": {
+        "$type": "fontSizes",
+        "$value": "15",
+        "$description": "Panel titles, emphasized body"
+      },
+      "xl": {
+        "$type": "fontSizes",
+        "$value": "18",
+        "$description": "Modal titles, card headings"
+      },
+      "2xl": {
+        "$type": "fontSizes",
+        "$value": "22",
+        "$description": "Page headings"
+      }
+    },
+    "fontWeight": {
+      "regular": {
+        "$type": "fontWeights",
+        "$value": "Regular",
+        "$description": "Body text, descriptions"
+      },
+      "medium": {
+        "$type": "fontWeights",
+        "$value": "Medium",
+        "$description": "Names, emphasized labels"
+      },
+      "semiBold": {
+        "$type": "fontWeights",
+        "$value": "Semi Bold",
+        "$description": "Labels, panel titles"
+      },
+      "bold": {
+        "$type": "fontWeights",
+        "$value": "Bold",
+        "$description": "Headings, modal titles"
+      }
+    },
+    "lineHeight": {
+      "none": {
+        "$type": "lineHeights",
+        "$value": "1",
+        "$description": "Buttons, stat values, single-line display elements"
+      },
+      "tight": {
+        "$type": "lineHeights",
+        "$value": "1.2",
+        "$description": "Headings and section titles"
+      },
+      "normal": {
+        "$type": "lineHeights",
+        "$value": "1.5",
+        "$description": "Body text — system default"
+      },
+      "relaxed": {
+        "$type": "lineHeights",
+        "$value": "1.6",
+        "$description": "Descriptions, helper text, accordion body"
+      }
+    },
+    "letterSpacing": {
+      "tightest": {
+        "$type": "letterSpacing",
+        "$value": "-0.5px",
+        "$description": "Section headings and large display titles"
+      },
+      "none": {
+        "$type": "letterSpacing",
+        "$value": "0px",
+        "$description": "Body text — default tracking"
+      },
+      "xs": {
+        "$type": "letterSpacing",
+        "$value": "0.5px",
+        "$description": "Table headers, sidebar nav items"
+      },
+      "sm": {
+        "$type": "letterSpacing",
+        "$value": "0.6px",
+        "$description": "Micro / eyebrow uppercase labels"
+      },
+      "md": {
+        "$type": "letterSpacing",
+        "$value": "0.8px",
+        "$description": "Card titles, stat labels, badge labels"
+      },
+      "lg": {
+        "$type": "letterSpacing",
+        "$value": "1px",
+        "$description": "Sidebar logo subtitle"
+      },
+      "xl": {
+        "$type": "letterSpacing",
+        "$value": "1.2px",
+        "$description": "Sidebar section group headings"
+      },
+      "2xl": {
+        "$type": "letterSpacing",
+        "$value": "1.5px",
+        "$description": "Section eyebrow / tag labels"
+      }
+    },
+    "paragraphSpacing": {
+      "none": {
+        "$type": "paragraphSpacing",
+        "$value": "0"
+      },
+      "sm": {
+        "$type": "paragraphSpacing",
+        "$value": "4"
+      },
+      "md": {
+        "$type": "paragraphSpacing",
+        "$value": "6",
+        "$description": "Default — labels to hints"
+      },
+      "lg": {
+        "$type": "paragraphSpacing",
+        "$value": "8",
+        "$description": "Body copy sections"
+      }
+    },
+    "textCase": {
+      "none": {
+        "$type": "textCase",
+        "$value": "none"
+      },
+      "uppercase": {
+        "$type": "textCase",
+        "$value": "uppercase",
+        "$description": "Micro labels, eyebrows, section tags, table headers"
+      }
+    },
+    "textDecoration": {
+      "none": {
+        "$type": "textDecoration",
+        "$value": "none"
+      },
+      "underline": {
+        "$type": "textDecoration",
+        "$value": "underline"
+      }
+    },
+    "typography": {
+      "2xs": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.regular}",
+          "fontSize": "{fontSize.2xs}",
+          "lineHeight": "{lineHeight.normal}",
+          "letterSpacing": "{letterSpacing.none}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "9px · Regular — sidebar sub-labels"
+      },
+      "micro": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.bold}",
+          "fontSize": "{fontSize.micro}",
+          "lineHeight": "{lineHeight.normal}",
+          "letterSpacing": "{letterSpacing.sm}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.uppercase}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "10px · Bold · Uppercase · 0.6px — eyebrow tags, micro labels"
+      },
+      "caption": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.semiBold}",
+          "fontSize": "{fontSize.xs}",
+          "lineHeight": "{lineHeight.normal}",
+          "letterSpacing": "{letterSpacing.none}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "11px · Semi Bold — table headers, badges, captions"
+      },
+      "label-sm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.regular}",
+          "fontSize": "{fontSize.sm}",
+          "lineHeight": "{lineHeight.normal}",
+          "letterSpacing": "{letterSpacing.none}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "12px · Regular — form labels, secondary text"
+      },
+      "body": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.regular}",
+          "fontSize": "{fontSize.base}",
+          "lineHeight": "{lineHeight.normal}",
+          "letterSpacing": "{letterSpacing.none}",
+          "paragraphSpacing": "{paragraphSpacing.md}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "13px · Regular — body text, form inputs, table rows"
+      },
+      "label-md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.semiBold}",
+          "fontSize": "{fontSize.md}",
+          "lineHeight": "{lineHeight.normal}",
+          "letterSpacing": "{letterSpacing.none}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "14px · Semi Bold — large CTAs, modal titles, file-drop titles"
+      },
+      "label-lg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.semiBold}",
+          "fontSize": "{fontSize.lg}",
+          "lineHeight": "{lineHeight.normal}",
+          "letterSpacing": "{letterSpacing.none}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "15px · Semi Bold — panel titles, emphasized body"
+      },
+      "heading-xl": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.bold}",
+          "fontSize": "{fontSize.xl}",
+          "lineHeight": "{lineHeight.tight}",
+          "letterSpacing": "{letterSpacing.tightest}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "18px · Bold · -0.5px — modal titles, card headings"
+      },
+      "heading-2xl": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family}",
+          "fontWeight": "{fontWeight.bold}",
+          "fontSize": "{fontSize.2xl}",
+          "lineHeight": "{lineHeight.tight}",
+          "letterSpacing": "{letterSpacing.tightest}",
+          "paragraphSpacing": "{paragraphSpacing.none}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "22px · Bold · -0.5px — page headings"
+      }
+    },
+    "radius": {
+      "xs": {
+        "$type": "borderRadius",
+        "$value": "2"
+      },
+      "sm": {
+        "$type": "borderRadius",
+        "$value": "4"
+      },
+      "md": {
+        "$type": "borderRadius",
+        "$value": "6"
+      },
+      "lg": {
+        "$type": "borderRadius",
+        "$value": "8"
+      },
+      "xl": {
+        "$type": "borderRadius",
+        "$value": "10"
+      },
+      "2xl": {
+        "$type": "borderRadius",
+        "$value": "16"
+      },
+      "pill": {
+        "$type": "borderRadius",
+        "$value": "999"
+      }
+    },
+    "spacing": {
+      "0": {
+        "$type": "spacing",
+        "$value": "0",
+        "$description": "No gap"
+      },
+      "space-1": {
+        "$type": "spacing",
+        "$value": "4",
+        "$description": "Icon gap, micro spacing"
+      },
+      "space-2": {
+        "$type": "spacing",
+        "$value": "8",
+        "$description": "Component internal gap, button padding V"
+      },
+      "space-3": {
+        "$type": "spacing",
+        "$value": "12",
+        "$description": "Inline elements, table row padding V"
+      },
+      "space-4": {
+        "$type": "spacing",
+        "$value": "16",
+        "$description": "Input padding V, sidebar item, panel padding"
+      },
+      "space-5": {
+        "$type": "spacing",
+        "$value": "20",
+        "$description": "Panel header/body padding"
+      },
+      "space-6": {
+        "$type": "spacing",
+        "$value": "24",
+        "$description": "Modal body padding"
+      },
+      "space-8": {
+        "$type": "spacing",
+        "$value": "32",
+        "$description": "Large section gap"
+      },
+      "space-10": {
+        "$type": "spacing",
+        "$value": "40",
+        "$description": "Page-level gap"
+      },
+      "space-12": {
+        "$type": "spacing",
+        "$value": "48",
+        "$description": "Major section gap"
+      },
+      "space-16": {
+        "$type": "spacing",
+        "$value": "64",
+        "$description": "Hero / feature spacing"
+      },
+      "space-20": {
+        "$type": "spacing",
+        "$value": "80",
+        "$description": "Page-section spacing"
+      },
+      "space-24": {
+        "$type": "spacing",
+        "$value": "96",
+        "$description": "Top-of-page hero gap"
+      }
+    },
+    "shadow": {
+      "sm": {
+        "$type": "boxShadow",
+        "$value": {
+          "x": "0",
+          "y": "1",
+          "blur": "2",
+          "spread": "0",
+          "color": "rgba(15,23,26,0.04)",
+          "type": "dropShadow"
+        }
+      },
+      "md": {
+        "$type": "boxShadow",
+        "$value": {
+          "x": "0",
+          "y": "4",
+          "blur": "16",
+          "spread": "0",
+          "color": "rgba(15,23,26,0.06)",
+          "type": "dropShadow"
+        }
+      },
+      "lg": {
+        "$type": "boxShadow",
+        "$value": {
+          "x": "0",
+          "y": "24",
+          "blur": "48",
+          "spread": "0",
+          "color": "rgba(0,0,0,0.5)",
+          "type": "dropShadow"
+        }
+      }
+    },
+    "motion": {
+      "duration-fast": {
+        "$type": "duration",
+        "$value": "100ms"
+      },
+      "duration-default": {
+        "$type": "duration",
+        "$value": "150ms"
+      },
+      "duration-medium": {
+        "$type": "duration",
+        "$value": "250ms"
+      },
+      "duration-slow": {
+        "$type": "duration",
+        "$value": "300ms"
+      },
+      "easing-standard": {
+        "$type": "cubicBezier",
+        "$value": [0.2, 0, 0.2, 1]
+      }
+    },
+    "sizing": {
+      "icon-xs": {
+        "$type": "sizing",
+        "$value": "12",
+        "$description": "Tiny decorative icons"
+      },
+      "icon-sm": {
+        "$type": "sizing",
+        "$value": "14",
+        "$description": "Button inline icons"
+      },
+      "icon-md": {
+        "$type": "sizing",
+        "$value": "16",
+        "$description": "Default icon size — checkboxes, radios"
+      },
+      "icon-lg": {
+        "$type": "sizing",
+        "$value": "18",
+        "$description": "Toolbar and nav icons"
+      },
+      "icon-xl": {
+        "$type": "sizing",
+        "$value": "20",
+        "$description": "Large icons"
+      },
+      "icon-2xl": {
+        "$type": "sizing",
+        "$value": "24",
+        "$description": "Extra large / feature icons"
+      },
+      "btn-sm": {
+        "$type": "sizing",
+        "$value": "28",
+        "$description": "Small button min-height"
+      },
+      "btn-md": {
+        "$type": "sizing",
+        "$value": "32",
+        "$description": "Default button min-height"
+      },
+      "input": {
+        "$type": "sizing",
+        "$value": "38",
+        "$description": "Input, select, and date field height"
+      },
+      "btn-lg": {
+        "$type": "sizing",
+        "$value": "40",
+        "$description": "Large button min-height"
+      },
+      "ibtn-sm": {
+        "$type": "sizing",
+        "$value": "28",
+        "$description": "Small icon button"
+      },
+      "ibtn-md": {
+        "$type": "sizing",
+        "$value": "32",
+        "$description": "Default icon button"
+      },
+      "ibtn-default": {
+        "$type": "sizing",
+        "$value": "38",
+        "$description": "Standard icon button (.ibtn-df)"
+      },
+      "ibtn-lg": {
+        "$type": "sizing",
+        "$value": "44",
+        "$description": "Large icon button"
+      },
+      "avatar-sm": {
+        "$type": "sizing",
+        "$value": "28",
+        "$description": "Small avatar — table rows"
+      },
+      "avatar-md": {
+        "$type": "sizing",
+        "$value": "30",
+        "$description": "TopNav avatar"
+      },
+      "toggle-track-w": {
+        "$type": "sizing",
+        "$value": "36",
+        "$description": "Toggle switch track width"
+      },
+      "toggle-track-h": {
+        "$type": "sizing",
+        "$value": "20",
+        "$description": "Toggle switch track height"
+      }
+    },
+    "borderWidth": {
+      "default": {
+        "$type": "borderWidth",
+        "$value": "1",
+        "$description": "Standard border — inputs, cards, dividers"
+      },
+      "medium": {
+        "$type": "borderWidth",
+        "$value": "1.5",
+        "$description": "Error and validation border width"
+      },
+      "thick": {
+        "$type": "borderWidth",
+        "$value": "2",
+        "$description": "Dashed upload zone border, focus outline, stepper circle"
+      }
+    },
+    "opacity": {
+      "disabled": {
+        "$type": "opacity",
+        "$value": "40%",
+        "$description": "Disabled interactive elements"
+      },
+      "hover-ghost": {
+        "$type": "opacity",
+        "$value": "88%",
+        "$description": "Ghost button and element hover state"
+      },
+      "overlay-light": {
+        "$type": "opacity",
+        "$value": "35%",
+        "$description": "Modal backdrop opacity on light surfaces"
+      },
+      "overlay-dark": {
+        "$type": "opacity",
+        "$value": "55%",
+        "$description": "Modal backdrop opacity on dark surfaces"
+      }
+    }
+  },
+
+  "light": {
+    "color": {
+      "primary": {
+        "$type": "color",
+        "$value": "#00C28A",
+        "$description": "Brand teal — primary CTAs, active states, focus rings"
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "#00B07C",
+        "$description": "Primary teal on hover"
+      },
+      "primary-pressed": {
+        "$type": "color",
+        "$value": "#007060",
+        "$description": "Primary teal at pressed state; also primary text on light surfaces"
+      },
+      "neutral": {
+        "$type": "color",
+        "$value": "#597179"
+      },
+      "white": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "#0A0E0F",
+        "$description": "Darkest neutral; text on primary CTA"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#00C28A"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "#B80E2A",
+        "$description": "Danger text and icons on light surfaces"
+      },
+      "danger-on": {
+        "$type": "color",
+        "$value": "#B80E2A",
+        "$description": "On-danger color on light surfaces"
+      },
+      "danger-pressed": {
+        "$type": "color",
+        "$value": "#9A0A22",
+        "$description": "Danger CTA pressed"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#7A6000",
+        "$description": "Warning text on light surfaces"
+      },
+      "warning-on": {
+        "$type": "color",
+        "$value": "#7A6000",
+        "$description": "On-warning color on light surfaces"
+      },
+      "warning-fill": {
+        "$type": "color",
+        "$value": "#FFCE00",
+        "$description": "Warning surface tint — alert backgrounds, badge fills"
+      },
+      "info": {
+        "$type": "color",
+        "$value": "#007074"
+      },
+      "info-on": {
+        "$type": "color",
+        "$value": "#007074"
+      },
+      "backdrop": {
+        "$type": "color",
+        "$value": "rgba(0,0,0,0.35)",
+        "$description": "Modal / dialog scrim on light surfaces"
+      }
+    },
+    "surface": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#F0F3F5",
+        "$description": "App background"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Card and modal surface"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#DFE9EC",
+        "$description": "Secondary surface, app shell panel"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#A1BDC6",
+        "$description": "Tertiary surface, muted fills"
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "#E2E8EA",
+        "$description": "Default divider and card border"
+      },
+      "medium": {
+        "$type": "color",
+        "$value": "rgba(62,83,91,0.2)",
+        "$description": "Medium-emphasis border — inputs, menus"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#CDD5D9",
+        "$description": "High-emphasis border"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#182023",
+        "$description": "Primary body text"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#3E535B",
+        "$description": "Secondary / supporting text"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#506771",
+        "$description": "Sidebar group labels, TOC, muted text"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#597179",
+        "$description": "Placeholder and de-emphasized text"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "rgba(0,0,0,0.4)",
+        "$description": "Disabled text"
+      },
+      "reversed": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Text on dark/colored backgrounds"
+      }
+    }
+  },
+
+  "dark": {
+    "color": {
+      "primary": {
+        "$type": "color",
+        "$value": "#00C28A",
+        "$description": "Brand teal — primary CTAs, active states, focus rings"
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "#00B07C",
+        "$description": "Primary teal on hover"
+      },
+      "primary-pressed": {
+        "$type": "color",
+        "$value": "#007060",
+        "$description": "Primary teal at pressed state"
+      },
+      "neutral": {
+        "$type": "color",
+        "$value": "#597179"
+      },
+      "white": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "#0A0E0F",
+        "$description": "Darkest neutral; text on primary CTA"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#00C28A"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "#D41840",
+        "$description": "Danger CTA fill on dark surfaces (resting)"
+      },
+      "danger-on": {
+        "$type": "color",
+        "$value": "#F06B6B",
+        "$description": "Danger text and icons on dark surfaces (5.1:1)"
+      },
+      "danger-pressed": {
+        "$type": "color",
+        "$value": "#9A0A22",
+        "$description": "Danger CTA pressed"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#C9A300",
+        "$description": "Warning text on dark surfaces"
+      },
+      "warning-on": {
+        "$type": "color",
+        "$value": "#C9A300",
+        "$description": "On-warning color on dark surfaces"
+      },
+      "warning-fill": {
+        "$type": "color",
+        "$value": "#FFCE00",
+        "$description": "Warning surface tint — alert backgrounds, badge fills"
+      },
+      "info": {
+        "$type": "color",
+        "$value": "#00BCC2"
+      },
+      "info-on": {
+        "$type": "color",
+        "$value": "#00BCC2"
+      },
+      "backdrop": {
+        "$type": "color",
+        "$value": "rgba(0,0,0,0.55)",
+        "$description": "Modal / dialog scrim on dark surfaces"
+      }
+    },
+    "surface": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#0A0E0F",
+        "$description": "App background"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "#182023",
+        "$description": "Card and modal surface"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#29373D",
+        "$description": "Secondary surface, app shell panel"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#3E535B",
+        "$description": "Tertiary surface, muted fills"
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "#1F2A2D",
+        "$description": "Default divider and card border"
+      },
+      "medium": {
+        "$type": "color",
+        "$value": "rgba(161,189,198,0.2)",
+        "$description": "Medium-emphasis border — inputs, menus"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#3E535B",
+        "$description": "High-emphasis border"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#DFE9EC",
+        "$description": "Primary body text"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#DFE9EC",
+        "$description": "Secondary / supporting text"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#6E8B94",
+        "$description": "Muted tertiary text"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#A1BDC6",
+        "$description": "Placeholder and de-emphasized text"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "rgba(0,0,0,0.4)",
+        "$description": "Disabled text"
+      },
+      "reversed": {
+        "$type": "color",
+        "$value": "#0A0E0F",
+        "$description": "Text on light/colored backgrounds"
+      }
+    }
+  },
+
+  "$themes": [
+    {
+      "id": "light",
+      "name": "Light",
+      "selectedTokenSets": {
+        "global": "source",
+        "light": "enabled",
+        "dark": "disabled"
+      }
+    },
+    {
+      "id": "dark",
+      "name": "Dark",
+      "selectedTokenSets": {
+        "global": "source",
+        "light": "disabled",
+        "dark": "enabled"
+      }
+    }
+  ],
+
+  "$metadata": {
+    "tokenSetOrder": [
+      "global",
+      "light",
+      "dark"
+    ]
+  }
+}

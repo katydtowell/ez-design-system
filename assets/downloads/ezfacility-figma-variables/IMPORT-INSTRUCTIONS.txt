@@ -1,0 +1,45 @@
+EZFacility — Figma Variables Import (v4)
+==========================================
+
+Three JSON files to import into Figma's native variables panel.
+
+  · Color & Surface  — 31 tokens × 2 modes (Light + Dark)
+  · Numeric          — 87 tokens × 1 mode
+      fontSize (9), radius (7), spacing (13), lineHeight (4),
+      letterSpacing (8), paragraphSpacing (4), sizing (18),
+      borderWidth (3), opacity (4)
+  · Effects          —  5 tokens × 3 modes (shadow-sm, -md, -lg)
+
+IMPORT FLOW (about 2 minutes):
+
+1. Open your Figma library file.
+2. Right rail → Local variables panel.
+3. Create three collections:
+
+     Collection name      Modes
+     ────────────────────────────────────────────────────────
+     Color & Surface      ezfacility-color-light, ezfacility-color-dark
+     Numeric              ezfacility-numeric
+     Effects              shadow-sm, shadow-md, shadow-lg
+
+   Mode names are case-sensitive — must match exactly.
+
+4. For each collection, switch to the matching mode tab, then ⋯ → Import,
+   pick the JSON for that mode:
+
+     Collection         Mode tab                       Import file
+     ────────────────────────────────────────────────────────────────────
+     Color & Surface    ezfacility-color-light         ezfacility-color-light.tokens.json
+     Color & Surface    ezfacility-color-dark          ezfacility-color-dark.tokens.json
+     Numeric            ezfacility-numeric             ezfacility-numeric.tokens.json
+     Effects            shadow-sm                      shadow-sm.tokens.json
+     Effects            shadow-md                      shadow-md.tokens.json
+     Effects            shadow-lg                      shadow-lg.tokens.json
+
+That's 6 imports total.
+
+NOTES ON NUMERIC VARIABLES:
+  · lineHeight values are stored as percentages (e.g. 150 = 1.5×).
+    When binding to a text layer, set the line height unit to % in Figma.
+  · letterSpacing and paragraphSpacing values are in px / pt.
+  · opacity values are 0–1 (e.g. 0.4 = 40% disabled opacity).

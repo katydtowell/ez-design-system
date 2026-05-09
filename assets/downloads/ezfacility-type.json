@@ -1,0 +1,50 @@
+{
+  "font/family": {
+    "$type": "string",
+    "$value": "Fira Sans",
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontWeight/bold": {
+    "$type": "string",
+    "$value": "Bold",
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontWeight/medium": {
+    "$type": "string",
+    "$value": "Medium",
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontWeight/regular": {
+    "$type": "string",
+    "$value": "Regular",
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontWeight/semiBold": {
+    "$type": "string",
+    "$value": "Semi Bold",
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Default"
+  }
+}

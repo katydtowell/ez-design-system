@@ -1,0 +1,248 @@
+{
+  "fontSize/2xl": {
+    "$type": "number",
+    "$value": 22.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/2xs": {
+    "$type": "number",
+    "$value": 9.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/base": {
+    "$type": "number",
+    "$value": 13.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/lg": {
+    "$type": "number",
+    "$value": 15.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/md": {
+    "$type": "number",
+    "$value": 14.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/micro": {
+    "$type": "number",
+    "$value": 10.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/sm": {
+    "$type": "number",
+    "$value": 12.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/xl": {
+    "$type": "number",
+    "$value": 18.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "fontSize/xs": {
+    "$type": "number",
+    "$value": 11.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "radius/2xl": {
+    "$type": "number",
+    "$value": 16.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "radius/lg": {
+    "$type": "number",
+    "$value": 8.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "radius/md": {
+    "$type": "number",
+    "$value": 6.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "radius/pill": {
+    "$type": "number",
+    "$value": 999.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "radius/sm": {
+    "$type": "number",
+    "$value": 4.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "radius/xl": {
+    "$type": "number",
+    "$value": 10.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "radius/xs": {
+    "$type": "number",
+    "$value": 2.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/0": {
+    "$type": "number",
+    "$value": 0.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/1": {
+    "$type": "number",
+    "$value": 4.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/10": {
+    "$type": "number",
+    "$value": 40.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/12": {
+    "$type": "number",
+    "$value": 48.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/16": {
+    "$type": "number",
+    "$value": 64.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/2": {
+    "$type": "number",
+    "$value": 8.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/3": {
+    "$type": "number",
+    "$value": 12.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/4": {
+    "$type": "number",
+    "$value": 16.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/5": {
+    "$type": "number",
+    "$value": 20.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/6": {
+    "$type": "number",
+    "$value": 24.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "spacing/8": {
+    "$type": "number",
+    "$value": 32.0,
+    "$extensions": {
+      "com.figma.scopes": [
+        "ALL_SCOPES"
+      ]
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Default"
+  }
+}

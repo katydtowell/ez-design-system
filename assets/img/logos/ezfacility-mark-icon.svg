@@ -1,0 +1,25 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Rectangle" d="M75 0H5C2.23858 0 0 2.23858 0 5V75C0 77.7614 2.23858 80 5 80H75C77.7614 80 80 77.7614 80 75V5C80 2.23858 77.7614 0 75 0Z" fill="url(#paint0_linear_5469_76471)"/>
+<g id="Group-2" filter="url(#filter0_d_5469_76471)">
+<path id="Path" fill-rule="evenodd" clip-rule="evenodd" d="M22.849 52.6382V43.9608H35.595V35.3527H22.849V27.3001H36.7188V18.4375H9.84375V61.5625H36.7188V52.6382H22.849Z" fill="var(--fill-0, white)"/>
+<path id="Path_2" fill-rule="evenodd" clip-rule="evenodd" d="M70.1562 51.5815H52.3585L69.5984 27.9171V18.4375H40V28.1023H54.8457L40 48.2031V61.5625H68.134L70.1562 51.5815Z" fill="var(--fill-0, white)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_5469_76471" x="5.84375" y="16.4375" width="68.3125" height="51.125" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="2"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.296903 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5469_76471"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5469_76471" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_5469_76471" x1="6585.69" y1="8000" x2="1844.97" y2="-0.00016655" gradientUnits="userSpaceOnUse">
+<stop stop-color="#182023"/>
+<stop offset="0.440158" stop-color="#0B7559"/>
+<stop offset="1" stop-color="#00C28A"/>
+</linearGradient>
+</defs>
+</svg>

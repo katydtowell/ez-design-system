@@ -1,0 +1,423 @@
+{
+  "Color & Surface": {
+    "$extensions": {
+      "modes": [
+        "Light",
+        "Dark"
+      ]
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "Light": "#e2e8ea",
+          "Dark": "rgba(161,189,198,0.15)"
+        }
+      },
+      "medium": {
+        "$type": "color",
+        "$value": {
+          "Light": "rgba(62,83,91,0.20)",
+          "Dark": "rgba(161,189,198,0.20)"
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": {
+          "Light": "#cdd5d9",
+          "Dark": "#3e535b"
+        }
+      }
+    },
+    "color": {
+      "danger": {
+        "$type": "color",
+        "$value": {
+          "Light": "#d41840",
+          "Dark": "#d41840"
+        }
+      },
+      "danger-on": {
+        "$type": "color",
+        "$value": {
+          "Light": "#b80e2a",
+          "Dark": "#f06b6b"
+        }
+      },
+      "danger-pressed": {
+        "$type": "color",
+        "$value": {
+          "Light": "#9a0a22",
+          "Dark": "#9a0a22"
+        }
+      },
+      "info": {
+        "$type": "color",
+        "$value": {
+          "Light": "#00bcc2",
+          "Dark": "#00bcc2"
+        }
+      },
+      "info-on": {
+        "$type": "color",
+        "$value": {
+          "Light": "#007074",
+          "Dark": "#007074"
+        }
+      },
+      "ink": {
+        "$type": "color",
+        "$value": {
+          "Light": "#0a0e0f",
+          "Dark": "#0a0e0f"
+        }
+      },
+      "neutral": {
+        "$type": "color",
+        "$value": {
+          "Light": "#597179",
+          "Dark": "#597179"
+        }
+      },
+      "primary": {
+        "$type": "color",
+        "$value": {
+          "Light": "#00c28a",
+          "Dark": "#00c28a"
+        }
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": {
+          "Light": "#00b07c",
+          "Dark": "#00b07c"
+        }
+      },
+      "primary-pressed": {
+        "$type": "color",
+        "$value": {
+          "Light": "#007060",
+          "Dark": "#007060"
+        }
+      },
+      "success": {
+        "$type": "color",
+        "$value": {
+          "Light": "#00c28a",
+          "Dark": "#00c28a"
+        }
+      },
+      "warning": {
+        "$type": "color",
+        "$value": {
+          "Light": "#ffce00",
+          "Dark": "#ffce00"
+        }
+      },
+      "warning-on": {
+        "$type": "color",
+        "$value": {
+          "Light": "#7a6000",
+          "Dark": "#c9a300"
+        }
+      },
+      "white": {
+        "$type": "color",
+        "$value": {
+          "Light": "#ffffff",
+          "Dark": "#ffffff"
+        }
+      }
+    },
+    "surface": {
+      "canvas": {
+        "$type": "color",
+        "$value": {
+          "Light": "#f0f3f5",
+          "Dark": "#0a0e0f"
+        }
+      },
+      "card": {
+        "$type": "color",
+        "$value": {
+          "Light": "#ffffff",
+          "Dark": "#182023"
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": {
+          "Light": "#dfe9ec",
+          "Dark": "#29373d"
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": {
+          "Light": "#a1bdc6",
+          "Dark": "#3e535b"
+        }
+      }
+    },
+    "text": {
+      "disabled": {
+        "$type": "color",
+        "$value": {
+          "Light": "rgba(0,0,0,0.4)",
+          "Dark": "rgba(0,0,0,0.4)"
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": {
+          "Light": "#597179",
+          "Dark": "#a1bdc6"
+        }
+      },
+      "primary": {
+        "$type": "color",
+        "$value": {
+          "Light": "#182023",
+          "Dark": "#dfe9ec"
+        }
+      },
+      "reversed": {
+        "$type": "color",
+        "$value": {
+          "Light": "#ffffff",
+          "Dark": "#0a0e0f"
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": {
+          "Light": "#3e535b",
+          "Dark": "#dfe9ec"
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": {
+          "Light": "#506771",
+          "Dark": "#6e8b94"
+        }
+      }
+    }
+  },
+  "Numeric": {
+    "$extensions": {
+      "modes": [
+        "Default"
+      ]
+    },
+    "fontSize": {
+      "2xl": {
+        "$type": "number",
+        "$value": {
+          "Default": 22.0
+        }
+      },
+      "2xs": {
+        "$type": "number",
+        "$value": {
+          "Default": 9.0
+        }
+      },
+      "base": {
+        "$type": "number",
+        "$value": {
+          "Default": 13.0
+        }
+      },
+      "lg": {
+        "$type": "number",
+        "$value": {
+          "Default": 15.0
+        }
+      },
+      "md": {
+        "$type": "number",
+        "$value": {
+          "Default": 14.0
+        }
+      },
+      "micro": {
+        "$type": "number",
+        "$value": {
+          "Default": 10.0
+        }
+      },
+      "sm": {
+        "$type": "number",
+        "$value": {
+          "Default": 12.0
+        }
+      },
+      "xl": {
+        "$type": "number",
+        "$value": {
+          "Default": 18.0
+        }
+      },
+      "xs": {
+        "$type": "number",
+        "$value": {
+          "Default": 11.0
+        }
+      }
+    },
+    "radius": {
+      "2xl": {
+        "$type": "number",
+        "$value": {
+          "Default": 16.0
+        }
+      },
+      "lg": {
+        "$type": "number",
+        "$value": {
+          "Default": 8.0
+        }
+      },
+      "md": {
+        "$type": "number",
+        "$value": {
+          "Default": 6.0
+        }
+      },
+      "pill": {
+        "$type": "number",
+        "$value": {
+          "Default": 999.0
+        }
+      },
+      "sm": {
+        "$type": "number",
+        "$value": {
+          "Default": 4.0
+        }
+      },
+      "xl": {
+        "$type": "number",
+        "$value": {
+          "Default": 10.0
+        }
+      },
+      "xs": {
+        "$type": "number",
+        "$value": {
+          "Default": 2.0
+        }
+      }
+    },
+    "spacing": {
+      "0": {
+        "$type": "number",
+        "$value": {
+          "Default": 0.0
+        }
+      },
+      "1": {
+        "$type": "number",
+        "$value": {
+          "Default": 4.0
+        }
+      },
+      "10": {
+        "$type": "number",
+        "$value": {
+          "Default": 40.0
+        }
+      },
+      "12": {
+        "$type": "number",
+        "$value": {
+          "Default": 48.0
+        }
+      },
+      "16": {
+        "$type": "number",
+        "$value": {
+          "Default": 64.0
+        }
+      },
+      "2": {
+        "$type": "number",
+        "$value": {
+          "Default": 8.0
+        }
+      },
+      "3": {
+        "$type": "number",
+        "$value": {
+          "Default": 12.0
+        }
+      },
+      "4": {
+        "$type": "number",
+        "$value": {
+          "Default": 16.0
+        }
+      },
+      "5": {
+        "$type": "number",
+        "$value": {
+          "Default": 20.0
+        }
+      },
+      "6": {
+        "$type": "number",
+        "$value": {
+          "Default": 24.0
+        }
+      },
+      "8": {
+        "$type": "number",
+        "$value": {
+          "Default": 32.0
+        }
+      }
+    }
+  },
+  "Type": {
+    "$extensions": {
+      "modes": [
+        "Default"
+      ]
+    },
+    "font": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": {
+          "Default": "Fira Sans"
+        }
+      }
+    },
+    "fontWeight": {
+      "bold": {
+        "$type": "fontWeight",
+        "$value": {
+          "Default": "Bold"
+        }
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": {
+          "Default": "Medium"
+        }
+      },
+      "regular": {
+        "$type": "fontWeight",
+        "$value": {
+          "Default": "Regular"
+        }
+      },
+      "semiBold": {
+        "$type": "fontWeight",
+        "$value": {
+          "Default": "Semi Bold"
+        }
+      }
+    }
+  }
+}

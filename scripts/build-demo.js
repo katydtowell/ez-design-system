@@ -11,12 +11,7 @@ const path = require('path');
 const SRC  = path.join(__dirname, '..');
 const DIST = path.join(SRC, 'dist');
 
-// Credit line injected before </footer> in every .m3-foot element
-const CREDIT_LINE =
-  '\n          <span class="m3-foot-demo">' +
-  'This is a demo designed and built by ' +
-  '<a href="https://www.katytowelldesign.com/" target="_blank" rel="noopener noreferrer">' +
-  '<strong>Katy Towell</strong></a></span>';
+const CREDIT_LINE = '';
 
 // Paths to exclude from the copy
 const SKIP = new Set(['dist', 'node_modules', '.git', 'scripts', '.vercel']);
